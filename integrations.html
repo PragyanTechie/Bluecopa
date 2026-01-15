@@ -1,0 +1,1123 @@
+<!DOCTYPE html><!-- This site was created in Webflow. https://webflow.com --><!-- Last Published: Tue Jan 13 2026 11:09:30 GMT+0000 (Coordinated Universal Time) --><html data-wf-domain="www.bluecopa.com" data-wf-page="69493df982efc5a4fa371976" data-wf-site="6942ce8fafb579017202a0e0" lang="en"><head><meta charset="utf-8"/><title>Integrations | Bluecopa</title><meta content="https://cdn.prod.website-files.com/691c5a5a8080898dc37590b2/691ed4028698dfee9d90a0e3_b8cb46543f82f83333fcccb0cfc4f377_Screenshot%202025-11-20%20140905.png" property="og:image"/><meta content="https://cdn.prod.website-files.com/691c5a5a8080898dc37590b2/691ed4028698dfee9d90a0e3_b8cb46543f82f83333fcccb0cfc4f377_Screenshot%202025-11-20%20140905.png" property="twitter:image"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="Webflow" name="generator"/><link href="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/css/bluecopa.webflow.shared.16785b8f9.min.css" rel="stylesheet" type="text/css" integrity="sha384-Fnhbj5HmvobNLM04Tt/N3ktAo5Gi2pNjUgI0o7WMtqPEosD+NxOPnLJ62+YgYm8Q" crossorigin="anonymous"/><script type="text/javascript">!function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);</script><link href="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6947e4fd9877dcc5e291f3b5_favicon.png" rel="shortcut icon" type="image/x-icon"/><link href="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6947e5237991169cd74e0c78_webclip.png" rel="apple-touch-icon"/><!-- Keep this css code to improve the font quality-->
+<style>
+  * {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -o-font-smoothing: antialiased;
+}
+</style><script src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0%2F6544eda5f000985a163a8687%2F6942ce8fafb579017202a1b0%2Ffinsweetcomponentsconfig-1.0.5.js" type="module" async="" siteId="691c5a5a8080898dc37590b2" finsweet="components"></script></head><body><div class="page-wrapper"><div class="page-css w-embed"><style>
+
+/* Scrollbar base (WebKit) */
+.custom-scroll-bar::-webkit-scrollbar {
+  height: 4px; /* thickness */
+  padding:2rem;
+}
+
+/* Track (light background bar) */
+.custom-scroll-bar::-webkit-scrollbar-track {
+  background: #fff;  /* adjust to taste */
+  border-radius: 999px;
+}
+/* Thumb (“progress” part) */
+.custom-scroll-bar::-webkit-scrollbar-thumb {
+  background: #252525; /* dark foreground */
+  border-radius: 999px;
+}
+
+
+</style></div><div class="global-styles"><div class="style-overrides w-embed"><style>
+
+/* Ensure all elements inherit the color from its parent */
+a,
+.w-input,
+.w-select,
+.w-tab-link,
+.w-nav-link,
+.w-nav-brand,
+.w-dropdown-btn,
+.w-dropdown-toggle,
+.w-slider-arrow-left,
+.w-slider-arrow-right,
+.w-dropdown-link {
+  color: inherit;
+  text-decoration: inherit;
+  font-size: inherit;
+}
+
+/* Focus state style for keyboard navigation for the focusable elements */
+*[tabindex]:focus-visible,
+  input[type="file"]:focus-visible {
+   outline: 0.125rem solid #4d65ff;
+   outline-offset: 0.125rem;
+}
+
+/* Get rid of top margin on first element in any rich text element */
+.w-richtext > :not(div):first-child, .w-richtext > div:first-child > :first-child {
+  margin-top: 0 !important;
+}
+
+/* Get rid of bottom margin on last element in any rich text element */
+.w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+	margin-bottom: 0 !important;
+}
+
+/* Prevent all click and hover interaction with an element */
+.pointer-events-off {
+	pointer-events: none;
+}
+
+/* Enables all click and hover interaction with an element */
+.pointer-events-on {
+  pointer-events: auto;
+}
+
+/* Create a class of .div-square which maintains a 1:1 dimension of a div */
+.div-square::after {
+	content: "";
+	display: block;
+	padding-bottom: 100%;
+}
+
+/* Make sure containers never lose their center alignment */
+.container-medium,.container-small, .container-large {
+	margin-right: auto !important;
+  margin-left: auto !important;
+}
+
+
+/* Apply "..." after 3 lines of text */
+.text-style-3lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 3;
+	-webkit-box-orient: vertical;
+}
+
+/* Apply "..." after 2 lines of text */
+.text-style-2lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+}
+
+/* Adds inline flex display */
+.display-inlineflex {
+  display: inline-flex;
+}
+
+/* These classes are never overwritten */
+.hide {
+  display: none !important;
+}
+
+/* Remove default Webflow chevron from form select */
+select{
+  -webkit-appearance:none;
+}
+
+
+@media screen and (max-width: 991px) {
+    .hide, .hide-tablet {
+        display: none !important;
+    }
+}
+  @media screen and (max-width: 767px) {
+    .hide-mobile-landscape{
+      display: none !important;
+    }
+}
+  @media screen and (max-width: 479px) {
+    .hide-mobile{
+      display: none !important;
+    }
+}
+ 
+.margin-0 {
+  margin: 0rem !important;
+}
+  
+.padding-0 {
+  padding: 0rem !important;
+}
+
+.spacing-clean {
+padding: 0rem !important;
+margin: 0rem !important;
+}
+
+.margin-top {
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-top {
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+  
+.margin-right {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-right {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-bottom {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-bottom {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-left {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+  
+.padding-left {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+  
+.margin-horizontal {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+
+.padding-horizontal {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+
+.margin-vertical {
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+  
+.padding-vertical {
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+/* Apply "..." at 100% width */
+.truncate-width { 
+		width: 100%; 
+    white-space: nowrap; 
+    overflow: hidden; 
+    text-overflow: ellipsis; 
+}
+/* Removes native scrollbar */
+.no-scrollbar {
+    -ms-overflow-style: none;
+    overflow: -moz-scrollbars-none; 
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.tabs_tab-item .tab-height {
+height:0rem;
+}
+
+.tabs_tab-item.is-tab-active .tab-height {
+  height: 8.75rem;
+}
+
+.tabs_tab-item .management-tab-height{
+	height:0rem;
+}
+
+.tabs_tab-item.is-tab-active .management-tab-height{
+	height:3rem;
+}
+
+
+@media (max-width: 991px) {
+  .tabs_tab-item.is-tab-active .tab-height {
+    height: auto; 
+  }
+  
+    .tabs_tab-item.is-tab-active .management-tab-height{
+	 height: auto; 
+	}
+}
+
+.tabs_tab-item .tab-icon-v {
+  transform: translate(-50%, -50%);
+
+}
+
+.tabs_tab-item.is-tab-active .tab-icon-v {
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+.truncate-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;   /* number of lines */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+
+
+.truncate-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;   /* number of lines */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+
+
+
+@media (max-width:479px){
+.truncate-3 {
+ -webkit-line-clamp: 4;   /* number of lines */
+}}
+
+.hero-tagline-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+@media(max-width:1400px){
+.hero-background-lottie{
+width: auto;
+height:calc(100% + 10px);
+}
+}
+
+.hero-tagline-wrapper::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -150%;
+  width: 150%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.8) 50%,
+    transparent 100%
+  );
+  animation: shimmer 3s infinite;
+}
+
+
+
+@keyframes shimmer {
+  100% {
+    left: 150%;
+  }
+}
+
+/* Scroll Bar Design */
+/* Scrollbar base (WebKit) */
+.category-cms-list::-webkit-scrollbar {
+  height: 4px; /* thickness */
+}
+
+/* Track (light background bar) */
+.category-cms-list::-webkit-scrollbar-track {
+  background: #fff;  /* adjust to taste */
+  border-radius: 999px;
+}
+/* Thumb (“progress” part) */
+.category-cms-list::-webkit-scrollbar-thumb {
+  background: #252525; /* dark foreground */
+  border-radius: 999px;
+}
+
+/* Track (light background bar) */
+.category-cms-list.is-alt::-webkit-scrollbar-track {
+  background: #A5A5A5;  /* adjust to taste */
+  border-radius: 999px;
+}
+.category-cms-list.is-alt::-webkit-scrollbar-thumb {
+  background: #fff; /* dark foreground */
+  border-radius: 999px;
+}
+
+.navbar_dropdwn-toggle.open .dropdown-chevron {
+  transform: rotate(180deg);
+  transition: transform 0.3s ease;
+  
+}
+.categorygrid-item-wrapper:hover .heading-h4, .featured-image-wrapper:hover .heading-h3 {
+text-decoration:underline;
+
+}
+
+/*Resource Center Css */
+.category-item-heading {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;      /* limit to 2 lines */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.category-item-subheading{
+  display: -webkit-box;
+  -webkit-line-clamp: 2;      /* limit to 2 lines */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/*Style for Category Internal pages*/
+.more-resources-heading{
+  display: -webkit-box;
+  -webkit-line-clamp: 3;   /* number of lines */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* underline .heading-h4 when its .more-resources-card parent is hovered */
+.more-resources-card:hover .heading-h4 {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;   /* optional */
+  text-underline-offset: 0.25rem;     /* optional */
+}
+
+
+.featured-link:hover .text-size-cta, .featured-link:hover .heading-h4, .blog-banner:hover .text-size-medium {
+  text-decoration: underline;
+}
+
+
+</style></div><div class="color-schemes w-embed"><style>
+/* Color Schemes Controls*/
+<meta name="relume-color-schemes" content="false"/>
+
+  .color-scheme-1 {
+/*All sections should point to Color Scheme 1*/
+
+  }
+
+  .color-scheme-2 {
+    --color-scheme-1--text: var(--color-scheme-2--text);
+    --color-scheme-1--background: var(--color-scheme-2--background);
+    --color-scheme-1--foreground: var(--color-scheme-2--foreground);
+    --color-scheme-1--border: var(--color-scheme-2--border);
+    --color-scheme-1--accent: var(--color-scheme-2--accent);
+  }
+
+  .color-scheme-3 {
+    --color-scheme-1--text: var(--color-scheme-3--text);
+    --color-scheme-1--background: var(--color-scheme-3--background);
+    --color-scheme-1--foreground: var(--color-scheme-3--foreground);
+    --color-scheme-1--border: var(--color-scheme-3--border);
+    --color-scheme-1--accent: var(--color-scheme-3--accent);
+  }
+
+  .color-scheme-4 {
+    --color-scheme-1--text: var(--color-scheme-4--text);
+    --color-scheme-1--background: var(--color-scheme-4--background);
+    --color-scheme-1--foreground: var(--color-scheme-4--foreground);
+    --color-scheme-1--border: var(--color-scheme-4--border);
+    --color-scheme-1--accent: var(--color-scheme-4--accent);
+  }
+
+  .color-scheme-5 {
+    --color-scheme-1--text: var(--color-scheme-5--text);
+    --color-scheme-1--background: var(--color-scheme-5--background);
+    --color-scheme-1--foreground: var(--color-scheme-5--foreground);
+    --color-scheme-1--border: var(--color-scheme-5--border);
+    --color-scheme-1--accent: var(--color-scheme-5--accent);
+  }
+
+  .color-scheme-6 {
+    --color-scheme-1--text: var(--color-scheme-6--text);
+    --color-scheme-1--background: var(--color-scheme-6--background);
+    --color-scheme-1--foreground: var(--color-scheme-6--foreground);
+    --color-scheme-1--border: var(--color-scheme-6--border);
+    --color-scheme-1--accent: var(--color-scheme-6--accent);
+  }
+
+  .color-scheme-7 {
+    --color-scheme-1--text: var(--color-scheme-7--text);
+    --color-scheme-1--background: var(--color-scheme-7--background);
+    --color-scheme-1--foreground: var(--color-scheme-7--foreground);
+    --color-scheme-1--border: var(--color-scheme-7--border);
+    --color-scheme-1--accent: var(--color-scheme-7--accent);
+  }
+
+  .color-scheme-8 {
+    --color-scheme-1--text: var(--color-scheme-8--text);
+    --color-scheme-1--background: var(--color-scheme-8--background);
+    --color-scheme-1--foreground: var(--color-scheme-8--foreground);
+    --color-scheme-1--border: var(--color-scheme-8--border);
+    --color-scheme-1--accent: var(--color-scheme-8--accent);
+  }
+
+  .color-scheme-9 {
+    --color-scheme-1--text: var(--color-scheme-9--text);
+    --color-scheme-1--background: var(--color-scheme-9--background);
+    --color-scheme-1--foreground: var(--color-scheme-9--foreground);
+    --color-scheme-1--border: var(--color-scheme-9--border);
+    --color-scheme-1--accent: var(--color-scheme-9--accent);
+  }
+
+  .color-scheme-10 {
+    --color-scheme-1--text: var(--color-scheme-10--text);
+    --color-scheme-1--background: var(--color-scheme-10--background);
+    --color-scheme-1--foreground: var(--color-scheme-10--foreground);
+    --color-scheme-1--border: var(--color-scheme-10--border);
+    --color-scheme-1--accent: var(--color-scheme-10--accent);
+  }
+  
+/* Inherit slider dot colors */
+.w-slider-dot {
+  background-color: var(--color-scheme-1--text);
+  opacity: 0.20;
+}
+
+.w-slider-dot.w-active {
+  background-color: var(--color-scheme-1--text);
+  opacity: 1;
+}
+
+/* Override .w-slider-nav-invert styles */
+.w-slider-nav-invert .w-slider-dot {
+  background-color: var(--color-scheme-1--text) !important;
+  opacity: 0.20 !important;
+}
+
+.w-slider-nav-invert .w-slider-dot.w-active {
+  background-color: var(--color-scheme-1--text) !important;
+  opacity: 1 !important;
+}
+
+</style></div></div><div data-animation="default" class="navbar w-nav" data-easing2="ease" fs-scrolldisable-element="smart-nav" data-easing="ease" data-collapse="medium" data-w-id="54c1fb8f-3dd1-01e3-3671-820ff6efcd16" data-wf--nav--variant="base" role="banner" data-duration="400"><div class="nav-fixed-wrapper"><div class="nav-top-banner"><div class="container"><a href="https://bit.ly/3LcnTFp" target="_blank" class="nav-banner-container w-inline-block"><div class="text-size-medium">Bluecopa raises $7.5M from</div><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/69621d3e74621834ab2e18a3_nav-press-banner.png" loading="lazy" sizes="(max-width: 479px) 100vw, 239.8671875px" srcset="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/69621d3e74621834ab2e18a3_nav-press-banner-p-500.png 500w, https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/69621d3e74621834ab2e18a3_nav-press-banner-p-800.png 800w, https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/69621d3e74621834ab2e18a3_nav-press-banner-p-1080.png 1080w, https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/69621d3e74621834ab2e18a3_nav-press-banner-p-1600.png 1600w, https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/69621d3e74621834ab2e18a3_nav-press-banner.png 1695w" alt="" class="nav-banner-new-image"/><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/69624fc478b348053f4d9f8d_Analog%20Capital%20Logo.png" loading="lazy" sizes="100vw" srcset="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/69624fc478b348053f4d9f8d_Analog%20Capital%20Logo-p-500.png 500w, https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/69624fc478b348053f4d9f8d_Analog%20Capital%20Logo-p-800.png 800w, https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/69624fc478b348053f4d9f8d_Analog%20Capital%20Logo.png 818w" alt="" class="press-banner-logo"/><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/69624fc43c7dea665aad8aff_Blume.png" loading="lazy" alt="" class="press-banner-logo blume"/><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/69624fc4826caba2f8a9666f_Dallas.png" loading="lazy" alt="" class="press-banner-logo dalas"/><div class="nav-banner-button"><div class="text-size-regular">Read press release</div></div></a></div></div><div class="navbar_component"><div load-seq="2" class="navbar_container"><a href="/" class="navbar_logo-link w-nav-brand"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a147_Logo-wide.svg" alt="" class="navbar2_logo"/></a><nav role="navigation" id="w-node-_54c1fb8f-3dd1-01e3-3671-820ff6efcd1a-f6efcd16" class="navbar_menu is-page-height-tablet no-scrollbar w-nav-menu"><div class="navbar_menu-dropdown"><div class="navbar_dropdwn-toggle"><div class="nav-bar-dropdown-toggle-header"><div class="text-size-regular nav-dd-top-text">Platform</div><div class="dropdown-chevron w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></div></div><div class="navbar_dropdown-list"><div class="nav-dd-wrapper"><div class="container nav nav-container-150rem"><div class="nav-container"><div id="w-node-_032f6658-5136-0c26-3e1e-57d959b04a8a-f6efcd16" data-current="Tab 1" data-easing="ease-in-out" data-duration-in="200" data-duration-out="0" class="nav-tabs w-tabs"><div class="nav-tab-menu w-tab-menu"><a data-w-tab="Tab 1" class="sub-nav-dd w-inline-block w-tab-link w--current"><div class="sub-nav-toggle"><div class="sub-nav-header"><div class="heading-h4">Platform</div><div class="icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+  <path d="M7.08594 4.16665L12.9193 9.99998L7.08594 15.8333" stroke="currentcolor" stroke-width="1.875" stroke-linecap="square"/>
+</svg></div></div><div class="sub-nav-subheading"><div class="text-size-medium">A fully autonomous finance operations platform for modern enterprises</div></div></div></a><a data-w-tab="Tab 2" class="sub-nav-dd w-inline-block w-tab-link"><div class="sub-nav-toggle"><div class="sub-nav-header"><div class="heading-h4">Platform capabilities</div><div class="icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+  <path d="M7.08594 4.16665L12.9193 9.99998L7.08594 15.8333" stroke="currentcolor" stroke-width="1.875" stroke-linecap="square"/>
+</svg></div></div><div class="sub-nav-subheading"><div class="text-size-medium">Get the flexibility to customise and extend the platform for your enterprise needs</div></div></div></a></div><div class="nav-tab-content w-tab-content"><div data-w-tab="Tab 1" class="nav-tab-planes w-tab-pane w--tab-active"><div class="nav-tab-plan-wrapper"><a href="/platform/order-to-cash" class="button page-nav-links w-inline-block"><div class="nav-link-icon-wrapper"><div class="icon nav-link-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <path d="M26.6709 5.82227C26.6709 4.49678 25.596 3.42188 24.2705 3.42188H8.08594C6.76045 3.42188 5.68555 4.49678 5.68555 5.82227V30.1748C5.68557 31.5003 6.76047 32.5752 8.08594 32.5752H25.0977C25.9663 32.5752 26.6709 31.8706 26.6709 31.002H27.8711C27.8711 32.5333 26.629 33.7744 25.0977 33.7744H8.08594C6.09773 33.7744 4.48635 32.163 4.48633 30.1748V5.82227C4.48633 3.83404 6.09771 2.22266 8.08594 2.22266H24.2705C26.2587 2.22266 27.8711 3.83404 27.8711 5.82227V6.00195H26.6709V5.82227Z" fill="currentcolor"/>
+  <path d="M26.9361 28V25.7261C25.9943 25.6028 25.1852 25.2711 24.5088 24.7309C23.8324 24.1907 23.3294 23.4434 23 22.4892L24.0177 22.0379C24.3345 22.8747 24.7699 23.5187 25.3238 23.97C25.8778 24.4214 26.6293 24.6471 27.5782 24.6471C28.413 24.6471 29.1756 24.4354 29.8661 24.012C30.5566 23.5886 30.9019 22.9061 30.9019 21.9647C30.9019 21.1695 30.6478 20.5308 30.1396 20.0485C29.6313 19.5664 28.6804 19.0976 27.2867 18.6419C25.8676 18.1818 24.8688 17.6563 24.2903 17.0652C23.7116 16.4742 23.4222 15.7044 23.4222 14.7559C23.4222 13.717 23.8136 12.8874 24.5964 12.2669C25.3791 11.6466 26.159 11.3113 26.9361 11.261V9H28.0342V11.261C28.7945 11.3385 29.4474 11.5531 29.993 11.9048C30.5385 12.2566 30.9908 12.7571 31.3497 13.406L30.374 13.9135C30.1121 13.4319 29.7517 13.0422 29.2929 12.7441C28.8339 12.4461 28.2496 12.2971 27.5401 12.2971C26.6925 12.2971 25.9774 12.5252 25.3947 12.9816C24.8118 13.438 24.5203 14.0294 24.5203 14.7559C24.5203 15.4423 24.7597 15.9982 25.2385 16.4237C25.7171 16.8493 26.6757 17.2935 28.1144 17.7562C29.4477 18.1861 30.4286 18.7382 31.0573 19.4123C31.6858 20.0866 32 20.9331 32 21.9519C32 23.0738 31.6122 23.965 30.8366 24.6255C30.0608 25.2861 29.1266 25.6572 28.0342 25.739V28H26.9361Z" fill="currentcolor"/>
+</svg></div><div>Order to Cash</div></div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="/platform/procure-to-pay" class="button page-nav-links w-inline-block"><div class="nav-link-icon-wrapper"><div class="icon nav-link-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <path d="M23.2656 2.39844C24.7014 2.39859 25.8652 3.5622 25.8652 4.99805V13.2383C29.6434 13.6506 32.5828 16.8503 32.583 20.7383H31.3828C31.3826 17.2332 28.5422 14.3916 25.0371 14.3916C22.8567 14.3916 20.937 15.4947 19.793 17.1758H21.4355V18.376H18.3262C17.9948 18.376 17.7266 18.1068 17.7266 17.7754V14.666H18.9258V16.3213C20.2289 14.5212 22.301 13.3171 24.665 13.2021V4.99805C24.665 4.22494 24.0387 3.59781 23.2656 3.59766H13.8184C13.4445 3.59775 13.0861 3.7478 12.8232 4.01367L5.08496 11.8398C4.82581 12.1019 4.67969 12.4556 4.67969 12.8242V31.1768C4.67987 31.9498 5.30699 32.5762 6.08008 32.5762H23.2656C24.0386 32.576 24.6649 31.9497 24.665 31.1768V27.8389C20.7881 27.5227 17.7412 24.2799 17.7412 20.3213H18.9404C18.9404 23.8265 21.7819 26.667 25.2871 26.667C27.4657 26.6668 29.3841 25.5664 30.5283 23.8877H28.958V22.6885H32C32.3312 22.6886 32.6005 22.9568 32.6006 23.2881V26.3193H31.4004V24.7324C30.1358 26.483 28.1456 27.6715 25.8652 27.8447V31.1768C25.865 32.6124 24.7013 33.7762 23.2656 33.7764H6.08008C4.64425 33.7764 3.48066 32.6125 3.48047 31.1768V12.8242C3.48047 12.1397 3.75016 11.4828 4.23145 10.9961L11.9697 3.16992C12.458 2.67608 13.1239 2.39853 13.8184 2.39844H23.2656Z" fill="currentcolor"/>
+  <path d="M12.9036 3.02026V11.9574H4" fill="currentcolor"/>
+  <path d="M13.5039 3.02026V11.9578C13.5037 12.289 13.2346 12.5574 12.9033 12.5574H4V11.3572H12.3037V3.02026H13.5039Z" fill="currentcolor"/>
+</svg></div><div>Procure to Pay</div></div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="/platform/record-to-report" class="button page-nav-links w-inline-block"><div class="nav-link-icon-wrapper"><div class="icon nav-link-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <path d="M18.54 27.1601V22.4701L7.71 11.6001L3 16.3101L13.87 27.1701L18.54 27.1601ZM7.71 13.4101L17.29 23.0001V25.8801H14.4L4.82 16.3101L7.71 13.4101Z" fill="currentcolor"/>
+  <path d="M24.4097 3.43994H12.8197C12.1955 3.44259 11.5978 3.6924 11.1574 4.1347C10.717 4.57699 10.4697 5.17576 10.4697 5.79994V9.99994L11.7497 11.2899V5.79994C11.7497 5.65943 11.7774 5.52029 11.8312 5.39047C11.8849 5.26065 11.9638 5.1427 12.0631 5.04334C12.1625 4.94398 12.2804 4.86516 12.4103 4.81139C12.5401 4.75762 12.6792 4.72994 12.8197 4.72994H23.8197V12.7299H31.7497V30.1999C31.7497 30.4837 31.637 30.7559 31.4363 30.9565C31.2357 31.1572 30.9635 31.2699 30.6797 31.2699H12.8197C12.5359 31.2699 12.2638 31.1572 12.0631 30.9565C11.8625 30.7559 11.7497 30.4837 11.7497 30.1999V29.4599L10.4697 28.1699V30.1699C10.4697 30.7941 10.717 31.3929 11.1574 31.8352C11.5978 32.2775 12.1955 32.5273 12.8197 32.5299H30.6497C31.2687 32.5274 31.862 32.2817 32.3015 31.8458C32.7411 31.41 32.9919 30.8189 32.9997 30.1999V12.1199L24.4097 3.43994Z" fill="currentcolor"/>
+</svg></div><div>Record to Report</div></div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="/platform/management-reporting" class="button page-nav-links w-inline-block"><div class="nav-link-icon-wrapper"><div class="icon nav-link-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <g clip-path="url(#clip0_3850_170035)">
+    <path d="M22.36 3H10.42C9.77726 3.00265 9.16174 3.25983 8.70819 3.71526C8.25464 4.17068 7.99999 4.78725 8 5.43V11.57L9.32 10.57V5.43C9.31999 5.13733 9.43556 4.85651 9.64157 4.64863C9.84758 4.44075 10.1273 4.32264 10.42 4.32H21.72V12.61H29.89V30.61C29.89 30.9027 29.7744 31.1835 29.5684 31.3914C29.3624 31.5993 29.0827 31.7174 28.79 31.72H10.42C10.1273 31.7174 9.84758 31.5993 9.64157 31.3914C9.43556 31.1835 9.31999 30.9027 9.32 30.61V27.11L8 28.48V30.57C7.99999 31.2127 8.25464 31.8293 8.70819 32.2847C9.16174 32.7402 9.77726 32.9974 10.42 33H28.79C29.4345 33 30.0526 32.744 30.5083 32.2883C30.964 31.8326 31.22 31.2145 31.22 30.57V11.94L22.36 3Z" fill="currentcolor"/>
+    <path d="M12.7503 24.09C13.8361 24.09 14.8975 23.768 15.8004 23.1648C16.7032 22.5615 17.4068 21.7041 17.8224 20.7009C18.2379 19.6978 18.3466 18.5939 18.1348 17.5289C17.923 16.464 17.4001 15.4858 16.6323 14.718C15.8645 13.9502 14.8863 13.4273 13.8213 13.2155C12.7564 13.0036 11.6525 13.1124 10.6493 13.5279C9.64617 13.9434 8.78875 14.6471 8.18551 15.5499C7.58226 16.4527 7.26027 17.5142 7.26027 18.6C7.26518 19.4948 7.49195 20.3744 7.92027 21.16L4.78027 23.93L5.66027 24.93L8.66027 22.26C9.17419 22.8365 9.80435 23.2976 10.5093 23.613C11.2142 23.9284 11.978 24.091 12.7503 24.09ZM12.7503 14.43C13.575 14.43 14.3812 14.6746 15.067 15.1328C15.7528 15.591 16.2872 16.2422 16.6028 17.0042C16.9185 17.7662 17.001 18.6046 16.8401 19.4135C16.6792 20.2224 16.2821 20.9654 15.6989 21.5486C15.1157 22.1318 14.3727 22.529 13.5638 22.6899C12.7549 22.8508 11.9165 22.7682 11.1545 22.4526C10.3925 22.1369 9.74125 21.6025 9.28305 20.9167C8.82484 20.231 8.58027 19.4247 8.58027 18.6C8.58027 17.494 9.01961 16.4334 9.80164 15.6514C10.5837 14.8693 11.6443 14.43 12.7503 14.43Z" fill="currentcolor"/>
+  </g>
+  <defs>
+    <clipPath id="clip0_3850_170035">
+      <rect width="36" height="36" fill="none"/>
+    </clipPath>
+  </defs>
+</svg></div><div>Management Reporting</div></div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="/platform/data-governance-and-controls" class="button page-nav-links w-inline-block"><div class="nav-link-icon-wrapper"><div class="icon nav-link-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <path d="M18.6252 3.38672L30.4699 7.53223V16.29C30.4779 19.9412 29.2876 23.4942 27.0812 26.4033L27.0803 26.4023C25.0103 29.3162 22.0224 31.4519 18.5939 32.4639L18.4103 32.5176L18.2258 32.4629C14.7712 31.4413 11.7643 29.2805 9.69452 26.332C7.50839 23.4221 6.33354 19.8763 6.35077 16.2363V7.47852L18.1984 3.38574L18.4113 3.31152L18.6252 3.38672ZM7.65058 8.4043V16.2432C7.63475 19.6061 8.72174 22.8814 10.7453 25.5674L10.7521 25.5762L10.758 25.585C12.6221 28.2404 15.315 30.1974 18.4103 31.1572C21.4877 30.2045 24.1681 28.2664 26.0324 25.6348L26.0392 25.626L26.0451 25.6182C28.0795 22.9358 29.1774 19.6595 29.1701 16.293V8.4541L18.4084 4.6875L7.65058 8.4043Z" fill="currentcolor"/>
+  <path d="M15 14.2344V22.2344H14V14.2344H15Z" fill="currentcolor"/>
+  <path d="M22.0359 14.4995C22.0357 14.3182 21.892 13.9517 21.2139 13.575C20.5681 13.2163 19.6107 12.9641 18.5005 12.964C17.3901 12.964 16.432 13.2162 15.7861 13.575C15.1081 13.9517 14.9643 14.3182 14.9641 14.4995C14.9641 14.6808 15.1076 15.048 15.7861 15.425C16.432 15.7838 17.3901 16.036 18.5005 16.036V17L18.0401 16.9868C15.7708 16.8588 14 15.7939 14 14.4995C14.0003 13.119 16.0153 12 18.5005 12L18.9599 12.0132C21.2291 12.1411 22.9997 13.2053 23 14.4995C23 15.8801 20.9857 16.9999 18.5005 17V16.036C19.6106 16.0359 20.5681 15.7837 21.2139 15.425C21.8925 15.048 22.0359 14.6808 22.0359 14.4995Z" fill="currentcolor"/>
+  <path d="M14.912 18C14.912 18.3164 15.1426 18.7766 15.8356 19.1919C16.4939 19.5863 17.4358 19.8464 18.5004 19.8464C19.5649 19.8464 20.5061 19.5862 21.1644 19.1919C21.8575 18.7766 22.088 18.3165 22.088 18H23C23 19.0217 22.3259 19.7734 21.5554 20.2351C20.75 20.7176 19.6693 21 18.5004 21C17.3317 21 16.2509 20.7175 15.4455 20.2351C14.6749 19.7734 14 19.0218 14 18H14.912Z" fill="currentcolor"/>
+  <path d="M14.912 22C14.912 22.3164 15.1426 22.7766 15.8356 23.1919C16.4939 23.5863 17.4358 23.8464 18.5004 23.8464C19.5649 23.8464 20.5061 23.5862 21.1644 23.1919C21.8575 22.7766 22.088 22.3165 22.088 22H23C23 23.0217 22.3259 23.7734 21.5554 24.2351C20.75 24.7176 19.6693 25 18.5004 25C17.3317 25 16.2509 24.7175 15.4455 24.2351C14.6749 23.7734 14 23.0218 14 22H14.912Z" fill="currentcolor"/>
+  <path d="M23 14.2344V22.2344H22V14.2344H23Z" fill="currentcolor"/>
+</svg></div><div>Data Governance and Controls</div></div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a></div></div><div data-w-tab="Tab 2" class="nav-tab-planes w-tab-pane"><div class="nav-tab-plan-wrapper"><a href="/integrations" aria-current="page" class="button page-nav-links w-inline-block w--current"><div class="nav-link-icon-wrapper"><div class="icon nav-link-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <path d="M15.0527 22.3726C15.0527 21.6271 14.4485 21.0232 13.7031 21.0229H6.31152V19.7222H13.7031C15.1665 19.7224 16.3525 20.9092 16.3525 22.3726V29.7544H15.0527V22.3726Z" fill="currentcolor"/>
+  <path d="M15.666 20.4094L16.125 20.8694L5.53418 31.4602L5.07422 31.0012L4.61426 30.5413L15.2061 19.9495L15.666 20.4094Z" fill="currentcolor"/>
+  <path d="M4.3877 7.06812C4.3877 5.60456 5.57453 4.41772 7.03809 4.41772H14.0928V5.71851H7.03809C6.2925 5.71851 5.68848 6.32253 5.68848 7.06812V14.1228H4.3877V7.06812Z" fill="currentcolor"/>
+  <path d="M30.3262 28.9639V21.8223H31.626V28.9639C31.6259 30.4273 30.44 31.6132 28.9766 31.6133H21.835V30.3135H28.9766C29.722 30.3134 30.3261 29.7093 30.3262 28.9639Z" fill="currentcolor"/>
+  <path d="M30.2656 7.01807C30.2656 6.27248 29.6606 5.66846 28.915 5.66846H22.5449C21.7993 5.66846 21.1953 6.27248 21.1953 7.01807V13.3882C21.1953 14.1338 21.7993 14.7388 22.5449 14.7388H28.915C29.6606 14.7388 30.2656 14.1338 30.2656 13.3882V7.01807ZM31.5654 13.3882C31.5654 14.8517 30.3786 16.0386 28.915 16.0386H22.5449C21.0814 16.0386 19.8945 14.8517 19.8945 13.3882V7.01807C19.8945 5.55451 21.0814 4.36768 22.5449 4.36768H28.915C30.3786 4.36768 31.5654 5.55451 31.5654 7.01807V13.3882Z" fill="currentcolor"/>
+</svg></div><div>Integrations</div></div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="/security" class="button page-nav-links w-inline-block"><div class="nav-link-icon-wrapper"><div class="icon nav-link-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+  <path d="M25.7295 6.67866L16.0088 3.21968L6.28027 6.67866V19.4404C6.28033 21.1728 7.15117 22.7993 8.58984 23.7587L16 28.6884L23.4199 23.7587H23.4209C24.867 22.8006 25.7294 21.1749 25.7295 19.4404V6.67866ZM27.0303 19.4404C27.0302 21.6055 25.9522 23.6389 24.1387 24.8408L16.3594 30.0117C16.1413 30.1564 15.8576 30.1567 15.6396 30.0117L7.87012 24.8417L7.86914 24.8408C6.06847 23.6402 4.97954 21.6075 4.97949 19.4404V6.22065C4.97949 5.9456 5.15295 5.6995 5.41211 5.60737L15.792 1.91792C15.9328 1.86785 16.0867 1.86786 16.2275 1.91792L26.5977 5.60737C26.8567 5.69956 27.0303 5.94568 27.0303 6.22065V19.4404Z" fill="currentcolor"/>
+  <path d="M20.8857 12.6338L15.0352 18.9131C14.8109 19.1539 14.4425 19.1892 14.1768 18.9951L11.2061 16.8252L11.9736 15.7754L14.4766 17.6045L19.9346 11.7471L20.8857 12.6338Z" fill="currentcolor"/>
+</svg></div><div>Security</div></div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="/samyxai" class="button page-nav-links w-inline-block"><div class="nav-link-icon-wrapper"><div class="icon nav-link-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <rect x="7.65" y="6.65" width="21.7" height="10.7" rx="5.35" stroke="currentcolor" stroke-width="1.3"/>
+  <path d="M12 21.6504H25C27.4024 21.6504 29.3496 23.5976 29.3496 26V30.3496H7.65039V26C7.65039 23.5976 9.59756 21.6504 12 21.6504Z" stroke="currentcolor" stroke-width="1.3"/>
+  <circle cx="14" cy="12" r="1" fill="currentcolor"/>
+  <circle cx="23" cy="12" r="1" fill="currentcolor"/>
+</svg></div><div>SamyxAI</div></div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a></div></div></div></div><div class="nav-2nd-col"><div class="blog-banner-wrapper"><div class="heading-h4">What’s New at Bluecopa</div><a href="https://bit.ly/45Oe1Ze" class="blog-banner w-inline-block"><div class="nav-banner-image-wrapper"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image.webp" loading="lazy" sizes="100vw" srcset="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image-p-500.webp 500w, https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image-p-800.webp 800w, https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image-p-1080.webp 1080w, https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image-p-1600.webp 1600w, https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image.webp 1964w" alt="" class="nav-banner-image"/></div><div class="nav-banner-content"><div class="nav-banner-header"><div class="text-size-medium">Bluecopa Raises $7.5M Series A to Build Autonomous Finance for Enterprises</div></div><div class="button is-link"><div class="text-size-cta">Read More</div><div class="icon pt-4px w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M5.66406 3.33332L10.3307 7.99999L5.66406 12.6667" stroke="currentcolor" stroke-width="1.5" stroke-linecap="square"/>
+</svg></div></div></div></a></div></div></div><div class="mobile-nav"><div data-hover="false" data-delay="0" class="mobile-nav-dd w-dropdown"><div id="toggle-open" class="mobile-nav-toggle w-dropdown-toggle"><div class="mobile-nav-header"><div class="dropdown-chevron w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div><div class="text-size-medium">Platform</div></div><div class="text-size-label">A fully autonomous finance operations platform for modern enterprises</div></div><nav class="nav-mobile-navigation w-dropdown-list"><a href="/platform/order-to-cash" class="button page-nav-links w-inline-block"><div class="text-size-cta">Order to Cash</div><div class="dropdown-chevron mobile-nav-link w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></a><a href="/platform/procure-to-pay" class="button page-nav-links w-inline-block"><div class="text-size-cta">Procure to Pay</div><div class="dropdown-chevron mobile-nav-link w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></a><a href="/platform/record-to-report" class="button page-nav-links w-inline-block"><div class="text-size-cta">Record to Report</div><div class="dropdown-chevron mobile-nav-link w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></a><a href="/platform/management-reporting" class="button page-nav-links w-inline-block"><div class="text-size-cta">Management Reporting</div><div class="dropdown-chevron mobile-nav-link w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></a><a href="/platform/compliance-and-controls-old" class="button page-nav-links w-inline-block"><div class="text-size-cta">Data Governance and Controls</div><div class="dropdown-chevron mobile-nav-link w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></a></nav></div></div><div class="mobile-nav"><div data-hover="false" data-delay="0" class="mobile-nav-dd w-dropdown"><div class="mobile-nav-toggle w-dropdown-toggle"><div class="mobile-nav-header"><div class="dropdown-chevron w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div><div class="text-size-medium">Platform capabilities</div></div><div class="text-size-label">Get the flexibility to customise and extend the platform for your enterprise needs</div></div><nav class="nav-mobile-navigation w-dropdown-list"><a href="/integrations-old" class="button page-nav-links w-inline-block"><div class="text-size-cta">Integrations</div><div class="dropdown-chevron mobile-nav-link w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></a><a href="/security-old" class="button page-nav-links w-inline-block"><div class="text-size-cta">Security</div><div class="dropdown-chevron mobile-nav-link w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></a><a href="/samyxai-old" class="button page-nav-links w-inline-block"><div class="text-size-cta">SamyxAI</div><div class="dropdown-chevron mobile-nav-link w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></a></nav></div></div></div></div></div></div><div class="mobile-nav-dropdown"><div data-hover="false" data-delay="0" class="navbar-mobile-dd w-dropdown"><div class="navbar-mobile-toggle w-dropdown-toggle"><div>Solutions</div><div class="dropdown-chevron w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></div><nav class="navbar-mobile-navigation w-dropdown-list"><div class="navbar-mobile-dd-subtitle"><div class="text-size-label event-none">Automate your excel-heavy finance workflows end to end</div></div><a href="/solutions/data-ingestion" class="navbar-mobile-dd-link w-inline-block"><div class="text-size-label">Data Ingestion</div><div class="icon pt-4px nav-arrow w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+  <path d="M6.07031 3.57147L11.0703 8.57147L6.07031 13.5715" stroke="currentcolor" stroke-width="2" stroke-linecap="square"/>
+</svg></div></a><a href="/solutions/recon-automation" class="navbar-mobile-dd-link w-inline-block"><div class="text-size-label">Recon Automation</div><div class="icon pt-4px nav-arrow w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+  <path d="M6.07031 3.57147L11.0703 8.57147L6.07031 13.5715" stroke="currentcolor" stroke-width="2" stroke-linecap="square"/>
+</svg></div></a><a href="/solutions/continuous-close" class="navbar-mobile-dd-link w-inline-block"><div class="text-size-label">Continuous Close</div><div class="icon pt-4px nav-arrow w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+  <path d="M6.07031 3.57147L11.0703 8.57147L6.07031 13.5715" stroke="currentcolor" stroke-width="2" stroke-linecap="square"/>
+</svg></div></a><a href="/solutions/automated-workflows" class="navbar-mobile-dd-link w-inline-block"><div class="text-size-label">Automated Workflows</div><div class="icon pt-4px nav-arrow w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+  <path d="M6.07031 3.57147L11.0703 8.57147L6.07031 13.5715" stroke="currentcolor" stroke-width="2" stroke-linecap="square"/>
+</svg></div></a><a href="/solutions/controls-and-audit-trails" class="navbar-mobile-dd-link w-inline-block"><div class="text-size-label">Controls and Audit Trails</div><div class="icon pt-4px nav-arrow w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+  <path d="M6.07031 3.57147L11.0703 8.57147L6.07031 13.5715" stroke="currentcolor" stroke-width="2" stroke-linecap="square"/>
+</svg></div></a><a href="/solutions/accelerate-reporting-cycles" class="navbar-mobile-dd-link w-inline-block"><div class="text-size-label">Accelerate Reporting Cycles</div><div class="icon pt-4px nav-arrow w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+  <path d="M6.07031 3.57147L11.0703 8.57147L6.07031 13.5715" stroke="currentcolor" stroke-width="2" stroke-linecap="square"/>
+</svg></div></a></nav></div></div><div class="mobile-nav-dropdown"><div data-hover="false" data-delay="0" class="navbar-mobile-dd w-dropdown"><div class="navbar-mobile-toggle w-dropdown-toggle"><div>Resource</div><div class="dropdown-chevron w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></div><nav class="navbar-mobile-navigation w-dropdown-list"><div class="navbar-mobile-dd-subtitle"><div class="text-size-label event-none">Articles, insights, and guides for finance leaders</div></div><a href="/resources" class="navbar-mobile-dd-link w-inline-block"><div class="text-size-label">Resources Center</div><div class="icon pt-4px nav-arrow w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+  <path d="M6.07031 3.57147L11.0703 8.57147L6.07031 13.5715" stroke="currentcolor" stroke-width="2" stroke-linecap="square"/>
+</svg></div></a><a href="/blog" class="navbar-mobile-dd-link w-inline-block"><div class="text-size-label">Blogs</div><div class="icon pt-4px nav-arrow w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+  <path d="M6.07031 3.57147L11.0703 8.57147L6.07031 13.5715" stroke="currentcolor" stroke-width="2" stroke-linecap="square"/>
+</svg></div></a><a href="/resources/customers" class="navbar-mobile-dd-link w-inline-block"><div class="text-size-label">Case Studies</div><div class="icon pt-4px nav-arrow w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+  <path d="M6.07031 3.57147L11.0703 8.57147L6.07031 13.5715" stroke="currentcolor" stroke-width="2" stroke-linecap="square"/>
+</svg></div></a><a href="/resources/ebooks" class="navbar-mobile-dd-link w-inline-block"><div class="text-size-label">E-books</div><div class="icon pt-4px nav-arrow w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+  <path d="M6.07031 3.57147L11.0703 8.57147L6.07031 13.5715" stroke="currentcolor" stroke-width="2" stroke-linecap="square"/>
+</svg></div></a></nav></div></div><div class="mobile-nav-dropdown"><div data-hover="false" data-delay="0" class="navbar-mobile-dd w-dropdown"><div class="navbar-mobile-toggle w-dropdown-toggle"><div>Company</div><div class="dropdown-chevron w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></div><nav class="navbar-mobile-navigation w-dropdown-list"><div class="navbar-mobile-dd-subtitle"><div class="text-size-label event-none">We are building an AI-native finance operations platform for CFOs</div></div><a href="/about" class="navbar-mobile-dd-link w-inline-block"><div class="text-size-label">About Us</div><div class="icon pt-4px nav-arrow w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+  <path d="M6.07031 3.57147L11.0703 8.57147L6.07031 13.5715" stroke="currentcolor" stroke-width="2" stroke-linecap="square"/>
+</svg></div></a><a href="/press" class="navbar-mobile-dd-link w-inline-block"><div class="text-size-label">Press Release</div><div class="icon pt-4px nav-arrow w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+  <path d="M6.07031 3.57147L11.0703 8.57147L6.07031 13.5715" stroke="currentcolor" stroke-width="2" stroke-linecap="square"/>
+</svg></div></a></nav></div></div><div class="navbar_menu-dropdown tablet-hide"><div class="navbar_dropdwn-toggle"><div>Solutions</div><div class="dropdown-chevron w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></div><div class="navbar_dropdown-list"><div class="nav-dd-wrapper"><div class="container main-decoration nav-container-150rem"><div class="container-line"></div><div class="container-line"></div></div><div class="container nav nav-container-150rem"><div class="nav-container"><div id="w-node-e5c1d1a2-0cfe-7e9d-eadd-ccafd0bfae13-f6efcd16" data-current="Tab 1" data-easing="ease-in-out" data-duration-in="200" data-duration-out="0" class="nav-tabs w-tabs"><div class="nav-tab-menu w-tab-menu"><a data-w-tab="Tab 1" class="sub-nav-dd w-inline-block w-tab-link w--current"><div class="sub-nav-toggle"><div class="sub-nav-header"><div class="heading-h4">Solutions</div><div class="icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+  <path d="M7.08594 4.16665L12.9193 9.99998L7.08594 15.8333" stroke="currentcolor" stroke-width="1.875" stroke-linecap="square"/>
+</svg></div></div><div class="sub-nav-subheading"><div class="text-size-medium">Automate your excel-heavy finance workflows end to end.</div></div></div></a><a data-w-tab="Tab 2" class="sub-nav-dd w-inline-block w-tab-link"></a></div><div class="nav-tab-content w-tab-content"><div data-w-tab="Tab 1" class="nav-tab-planes w-tab-pane w--tab-active"><div class="nav-tab-plan-wrapper"><a href="/solutions/data-ingestion" class="button page-nav-links w-inline-block"><div class="nav-link-icon-wrapper"><div class="icon nav-link-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <g clip-path="url(#clip0_3850_170068)">
+    <path d="M23.12 12.21L23 13.45C27.95 14.08 30.62 15.55 30.62 16.6C30.62 18.05 25.84 20.06 18.04 20.06C10.24 20.06 5.45996 18.06 5.45996 16.6C5.45996 15.53 8.03996 14.11 12.98 13.46L12.82 12.22C7.42996 12.93 4.20996 14.56 4.20996 16.6V28.2C4.20996 31.26 11.33 32.91 18.04 32.91C24.75 32.91 31.87 31.26 31.87 28.2V16.6C31.83 14.55 28.58 12.91 23.12 12.21ZM18 31.66C10.2 31.66 5.41996 29.66 5.41996 28.2V24.53C7.74996 26.27 13 27.2 18 27.2C23 27.2 28.25 26.27 30.58 24.53V28.2C30.58 29.65 25.8 31.66 18 31.66ZM30.58 22.49C30.58 23.93 25.8 26 18 26C10.2 26 5.41996 24 5.41996 22.54V18.65C7.74996 20.39 13 21.31 18 21.31C23 21.31 28.25 20.39 30.58 18.65V22.49Z" fill="currentcolor"/>
+    <path d="M17.3398 5.35002V16H18.6598V5.35002L21.8998 8.59002L22.8298 7.65002L18.4698 3.28002C18.4084 3.21773 18.3352 3.16827 18.2545 3.13452C18.1738 3.10076 18.0872 3.08337 17.9998 3.08337C17.9123 3.08337 17.8257 3.10076 17.745 3.13452C17.6643 3.16827 17.5912 3.21773 17.5298 3.28002L13.2598 7.56002L14.1998 8.49002L17.3398 5.35002Z" fill="currentcolor"/>
+  </g>
+  <defs>
+    <clipPath id="clip0_3850_170068">
+      <rect width="36" height="36" fill="none"/>
+    </clipPath>
+  </defs>
+</svg></div><div class="text-size-cta">Data Ingestion</div></div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="/solutions/recon-automation" class="button page-nav-links w-inline-block"><div class="nav-link-icon-wrapper"><div class="icon nav-link-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <g clip-path="url(#clip0_3850_170092)">
+    <path d="M13.0796 18.44L10.5896 20.14L11.2696 21.14L15.4496 18.27L12.5796 14.09L11.5796 14.77L13.2996 17.27C8.37965 16.27 4.57965 13.92 4.57965 11.8C4.58965 8.66002 10.7296 6.00002 17.9996 6.00002C25.2696 6.00002 31.4096 8.64002 31.4096 11.77C31.4096 13.05 30.3196 14.34 28.3496 15.38L28.9096 16.44C31.2996 15.18 32.6096 13.52 32.6096 11.77C32.6096 7.86002 26.1896 4.77002 17.9996 4.77002C9.80965 4.77002 3.38965 7.83002 3.38965 11.77C3.38965 14.89 8.14965 17.4 13.0796 18.44Z" fill="currentcolor"/>
+    <path d="M22.9196 17.56L25.4096 15.86L24.7296 14.86L20.5496 17.73L23.4196 21.91L24.4196 21.23L22.6996 18.73C27.6196 19.73 31.4196 22.08 31.4196 24.2C31.4096 27.34 25.2696 30 17.9996 30C10.7296 30 4.58965 27.34 4.58965 24.21C4.58965 22.93 5.67965 21.64 7.64965 20.6L7.08965 19.54C4.69965 20.8 3.38965 22.46 3.38965 24.21C3.38965 28.12 9.80965 31.21 17.9996 31.21C26.1896 31.21 32.6096 28.15 32.6096 24.21C32.6096 21.11 27.8496 18.6 22.9196 17.56Z" fill="currentcolor"/>
+  </g>
+  <defs>
+    <clipPath id="clip0_3850_170092">
+      <rect width="36" height="36" fill="none"/>
+    </clipPath>
+  </defs>
+</svg></div><div class="text-size-cta">Recon Automation</div></div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="/solutions/continuous-close" class="button page-nav-links w-inline-block"><div class="nav-link-icon-wrapper"><div class="icon nav-link-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <g clip-path="url(#clip0_3850_170080)">
+    <path d="M25.2903 8.57004V9.82004L29.6603 9.69004L29.5303 5.32005H28.2803L28.3403 7.42005C26.0613 5.32583 23.1457 4.05661 20.06 3.81549C16.9743 3.57436 13.897 4.37527 11.3203 6.09005L12.0203 7.09005C14.4001 5.51465 17.2451 4.79599 20.0876 5.05225C22.93 5.30851 25.6007 6.52442 27.6603 8.50005L25.2903 8.57004Z" fill="currentcolor"/>
+    <path d="M32.4502 15.3L31.2102 15.5C31.6519 18.3201 31.1175 21.2064 29.6954 23.6813C28.2734 26.1562 26.0489 28.0715 23.3902 29.11L24.3202 26.93L23.1702 26.44L21.4502 30.44L25.4502 32.16L26.0002 31L24.0002 30.2C26.8767 29.0277 29.2731 26.9186 30.8013 24.2143C32.3295 21.51 32.8999 18.369 32.4202 15.3H32.4502Z" fill="currentcolor"/>
+    <path d="M8.87969 23.72C8.01235 22.302 7.43416 20.7264 7.17844 19.0839C6.92271 17.4415 6.99451 15.7646 7.38969 14.15L8.62969 16.15L9.68969 15.49L7.40969 11.79L3.67969 14.08L4.33969 15.14L6.12969 14C5.4351 17.0263 5.77831 20.1982 7.10415 23.0059C8.42998 25.8135 10.6614 28.0937 13.4397 29.48L13.9997 28.4C11.8906 27.3471 10.1174 25.7263 8.87969 23.72Z" fill="currentcolor"/>
+    <path d="M19.33 20.26C20.7769 20.26 21.95 19.087 21.95 17.64C21.95 16.193 20.7769 15.02 19.33 15.02C17.883 15.02 16.71 16.193 16.71 17.64C16.71 19.087 17.883 20.26 19.33 20.26Z" fill="currentcolor"/>
+  </g>
+  <defs>
+    <clipPath id="clip0_3850_170080">
+      <rect width="36" height="36" fill="none"/>
+    </clipPath>
+  </defs>
+</svg></div><div class="text-size-cta">Continuous Close</div></div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="/solutions/automated-workflows" class="button page-nav-links w-inline-block"><div class="nav-link-icon-wrapper"><div class="icon nav-link-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <path d="M31.0833 26.91L27.6233 23.46L26.7733 24.31L29.1533 26.7H10.7633C9.60963 26.7 8.50319 26.2417 7.68741 25.4259C6.87162 24.6101 6.41332 23.5037 6.41332 22.35V21.97C6.41332 20.8163 6.87162 19.7099 7.68741 18.8941C8.50319 18.0783 9.60963 17.62 10.7633 17.62H15.7633C15.8583 18.1019 16.1176 18.5358 16.4969 18.8477C16.8763 19.1596 17.3522 19.3301 17.8433 19.3301C18.3344 19.3301 18.8103 19.1596 19.1897 18.8477C19.5691 18.5358 19.8284 18.1019 19.9233 17.62H24.9233C26.3953 17.62 27.8069 17.0353 28.8478 15.9944C29.8886 14.9536 30.4733 13.542 30.4733 12.07C30.4733 10.5981 29.8886 9.18639 28.8478 8.14556C27.8069 7.10474 26.3953 6.52 24.9233 6.52H9.15332C9.00906 6.0311 8.69346 5.61055 8.26436 5.3354C7.83526 5.06024 7.32139 4.9489 6.81689 5.02179C6.31238 5.09467 5.85103 5.34689 5.51735 5.73224C5.18366 6.11759 5 6.61026 5 7.12C5 7.62975 5.18366 8.12242 5.51735 8.50777C5.85103 8.89312 6.31238 9.14534 6.81689 9.21822C7.32139 9.29111 7.83526 9.17977 8.26436 8.90461C8.69346 8.62946 9.00906 8.20891 9.15332 7.72H24.8333C25.987 7.72 27.0935 8.17831 27.9092 8.99409C28.725 9.80987 29.1833 10.9163 29.1833 12.07C29.1833 13.2237 28.725 14.3301 27.9092 15.1459C27.0935 15.9617 25.987 16.42 24.8333 16.42H19.7533C19.597 16.0279 19.3267 15.6917 18.9773 15.4548C18.6279 15.218 18.2154 15.0914 17.7933 15.0914C17.3712 15.0914 16.9588 15.218 16.6094 15.4548C16.26 15.6917 15.9896 16.0279 15.8333 16.42H10.7633C9.29218 16.4226 7.88205 17.0082 6.8418 18.0485C5.80155 19.0887 5.21597 20.4989 5.21332 21.97V22.35C5.21597 23.8211 5.80155 25.2313 6.8418 26.2715C7.88205 27.3118 9.29218 27.8974 10.7633 27.9H29.2433L26.4533 30.69L27.3033 31.54L31.0833 27.76C31.1939 27.6462 31.2557 27.4937 31.2557 27.335C31.2557 27.1763 31.1939 27.0238 31.0833 26.91Z" fill="currentcolor"/>
+</svg></div><div class="text-size-cta">Automated Workflows</div></div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="/solutions/controls-and-audit-trails" class="button page-nav-links w-inline-block"><div class="nav-link-icon-wrapper"><div class="icon nav-link-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <g clip-path="url(#clip0_3850_169959)">
+    <path d="M31.8604 21.89C31.8558 21.3836 31.6791 20.8939 31.3592 20.5013C31.0394 20.1087 30.5954 19.8367 30.1004 19.73V6H28.8004V19.8C28.3686 19.9697 28.0008 20.2705 27.7488 20.66C27.4967 21.0495 27.373 21.5082 27.3951 21.9717C27.4172 22.4351 27.5839 22.88 27.8718 23.2438C28.1597 23.6076 28.5544 23.8721 29.0004 24V30H30.2904V24C30.7419 23.8601 31.1373 23.5803 31.4195 23.2011C31.7017 22.8218 31.8561 22.3627 31.8604 21.89Z" fill="currentcolor"/>
+    <path d="M20.2495 12.86C20.247 12.3814 20.0899 11.9164 19.8015 11.5343C19.5132 11.1523 19.1091 10.8737 18.6495 10.74V6H17.3495V10.73C16.8763 10.8652 16.462 11.1552 16.173 11.5536C15.8841 11.9521 15.737 12.4359 15.7554 12.9277C15.7739 13.4196 15.9567 13.891 16.2747 14.2667C16.5927 14.6424 17.0275 14.9006 17.5095 15V30H18.7995V15C19.2335 14.8381 19.6064 14.545 19.8662 14.1615C20.1261 13.778 20.26 13.3231 20.2495 12.86Z" fill="currentcolor"/>
+    <path d="M8.64022 19.33C8.63522 18.8462 8.4723 18.3773 8.17626 17.9946C7.88021 17.6119 7.46725 17.3364 7.00022 17.21V6H5.75022V17.2C5.27682 17.3342 4.86209 17.6233 4.57232 18.021C4.28255 18.4187 4.13447 18.902 4.15175 19.3938C4.16902 19.8855 4.35066 20.3573 4.66762 20.7337C4.98458 21.1101 5.41857 21.3693 5.90022 21.47V30H7.20022V21.42C7.62347 21.2582 7.98769 20.9718 8.24478 20.5986C8.50188 20.2255 8.63976 19.7831 8.64022 19.33Z" fill="currentcolor"/>
+  </g>
+  <defs>
+    <clipPath id="clip0_3850_169959">
+      <rect width="36" height="36" fill="none"/>
+    </clipPath>
+  </defs>
+</svg></div><div class="text-size-cta">Controls and Audit Trails</div></div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="/solutions/accelerate-reporting-cycles" class="button page-nav-links w-inline-block"><div class="nav-link-icon-wrapper"><div class="icon nav-link-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <g clip-path="url(#clip0_3850_170102)">
+    <path d="M22.36 3H10.42C9.77726 3.00265 9.16174 3.25983 8.70819 3.71526C8.25464 4.17068 7.99999 4.78725 8 5.43V11.57L9.32 10.57V5.43C9.31999 5.13733 9.43556 4.85651 9.64157 4.64863C9.84758 4.44075 10.1273 4.32264 10.42 4.32H21.72V12.61H29.89V30.61C29.89 30.9027 29.7744 31.1835 29.5684 31.3914C29.3624 31.5993 29.0827 31.7174 28.79 31.72H10.42C10.1273 31.7174 9.84758 31.5993 9.64157 31.3914C9.43556 31.1835 9.31999 30.9027 9.32 30.61V27.11L8 28.48V30.57C7.99999 31.2127 8.25464 31.8293 8.70819 32.2847C9.16174 32.7402 9.77726 32.9974 10.42 33H28.79C29.4345 33 30.0526 32.744 30.5083 32.2883C30.964 31.8326 31.22 31.2145 31.22 30.57V11.94L22.36 3Z" fill="currentcolor"/>
+    <path d="M14.2498 23.3801H15.5798V15.0001C15.5798 14.8224 15.5092 14.652 15.3836 14.5263C15.2579 14.4007 15.0875 14.3301 14.9098 14.3301H6.5598V15.6601H13.3098L4.0498 25.0001L4.9898 25.9401L14.2498 16.6801V23.3801Z" fill="currentcolor"/>
+  </g>
+  <defs>
+    <clipPath id="clip0_3850_170102">
+      <rect width="36" height="36" fill="none"/>
+    </clipPath>
+  </defs>
+</svg></div><div class="text-size-cta">Accelerate Reporting Cycles</div></div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a></div></div><div data-w-tab="Tab 2" class="nav-tab-planes w-tab-pane"><div class="nav-tab-plan-wrapper"><a href="#" class="button page-nav-links w-inline-block"><div>Controls</div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="#" class="button page-nav-links w-inline-block"><div>Management Reporting</div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="#" class="button page-nav-links w-inline-block"><div>Record to Report</div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="#" class="button page-nav-links w-inline-block"><div>Procure to Pay</div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="#" class="button page-nav-links w-inline-block"><div>Order to Cash</div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a></div></div></div></div><div class="nav-2nd-col"><div class="blog-banner-wrapper"><div class="heading-h4">What’s New at Bluecopa</div><a href="https://bit.ly/45Oe1Ze" class="blog-banner w-inline-block"><div class="nav-banner-image-wrapper"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image.webp" loading="lazy" sizes="100vw" srcset="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image-p-500.webp 500w, https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image-p-800.webp 800w, https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image-p-1080.webp 1080w, https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image-p-1600.webp 1600w, https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image.webp 1964w" alt="" class="nav-banner-image"/></div><div class="nav-banner-content"><div class="nav-banner-header"><div class="text-size-medium">Bluecopa Raises $7.5M Series A to Build Autonomous Finance for Enterprises</div></div><div class="button is-link"><div class="text-size-cta">Read More</div><div class="icon pt-4px w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M5.66406 3.33332L10.3307 7.99999L5.66406 12.6667" stroke="currentcolor" stroke-width="1.5" stroke-linecap="square"/>
+</svg></div></div></div></a></div></div></div><div class="mobile-nav"><div data-hover="false" data-delay="0" class="mobile-nav-dd w-dropdown"><div class="mobile-nav-toggle w-dropdown-toggle"><div class="mobile-nav-header"><div class="dropdown-chevron w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div><div class="text-size-medium">Solutions</div></div><div class="text-size-label">Automate your excel-heavy finance workflows end to end.</div></div><nav class="nav-mobile-navigation w-dropdown-list"><a href="/solutions/data-ingestion" class="button page-nav-links w-inline-block"><div class="text-size-cta">Data Ingestion</div><div class="dropdown-chevron mobile-nav-link w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></a><a href="/solutions/recon-automation" class="button page-nav-links w-inline-block"><div class="text-size-cta">Recon Automation</div><div class="dropdown-chevron mobile-nav-link w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></a><a href="/solutions/continuous-close" class="button page-nav-links w-inline-block"><div class="text-size-cta">Continuous Close</div><div class="dropdown-chevron mobile-nav-link w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></a><a href="/solutions/automated-workflows" class="button page-nav-links w-inline-block"><div class="text-size-cta">Automated Workflows</div><div class="dropdown-chevron mobile-nav-link w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></a><a href="/solutions/controls-and-audit-trails" class="button page-nav-links w-inline-block"><div class="text-size-cta">Controls and Audit Trails</div><div class="dropdown-chevron mobile-nav-link w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></a><a href="/solutions/accelerate-reporting-cycles" class="button page-nav-links w-inline-block"><div class="text-size-cta">Accelerate Reporting Cycles</div><div class="dropdown-chevron mobile-nav-link w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></a></nav></div></div></div></div></div></div><div class="navbar_menu-dropdown tablet-hide"><div class="navbar_dropdwn-toggle"><div>Resources</div><div class="dropdown-chevron w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></div><div class="navbar_dropdown-list"><div class="nav-dd-wrapper"><div class="container main-decoration nav-container-150rem"><div class="container-line"></div><div class="container-line"></div></div><div class="container nav nav-container-150rem"><div class="nav-container"><div id="w-node-_9f8510ec-2e3c-2b93-20e3-97920ea3b83a-f6efcd16" data-current="Tab 1" data-easing="ease-in-out" data-duration-in="200" data-duration-out="0" class="nav-tabs w-tabs"><div class="nav-tab-menu w-tab-menu"><a data-w-tab="Tab 1" class="sub-nav-dd w-inline-block w-tab-link w--current"><div class="sub-nav-toggle"><div class="sub-nav-header"><div class="heading-h4">Resources</div><div class="icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+  <path d="M7.08594 4.16665L12.9193 9.99998L7.08594 15.8333" stroke="currentcolor" stroke-width="1.875" stroke-linecap="square"/>
+</svg></div></div><div class="sub-nav-subheading"><div class="text-size-medium">Articles, insights, and guides for finance leaders.</div></div></div></a><a data-w-tab="Tab 2" class="sub-nav-dd w-inline-block w-tab-link"></a></div><div class="nav-tab-content w-tab-content"><div data-w-tab="Tab 1" class="nav-tab-planes w-tab-pane w--tab-active"><div class="nav-tab-plan-wrapper"><a href="/resources" class="button page-nav-links w-inline-block"><div class="nav-link-icon-wrapper"><div class="icon nav-link-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <path d="M5.26875 33C4.90625 33 4.60417 32.8762 4.3625 32.6287C4.12083 32.3812 4 32.0718 4 31.7005V9.51623C4 9.14495 4.08307 8.82781 4.24922 8.56481C4.41536 8.30182 4.66458 8.12391 4.99688 8.03109L19.2703 4.03978C19.6328 3.94696 19.9576 4.01658 20.2445 4.24863C20.5315 4.48068 20.675 4.78235 20.675 5.15364V8.12391H23.3938C23.7563 8.12391 24.0583 8.24768 24.3 8.4952C24.5417 8.74272 24.6625 9.05213 24.6625 9.42341V14.7142H23.3938V9.42341H5.26875V31.7005H18.0016L19.2703 33H5.26875ZM9.4375 8.12391H19.4063V5.33928L9.4375 8.12391ZM26.2938 32.1646C24.4208 32.1646 22.8349 31.4994 21.5359 30.169C20.237 28.8385 19.5875 27.2141 19.5875 25.2958C19.5875 23.3775 20.237 21.7532 21.5359 20.4227C22.8349 19.0923 24.4208 18.4271 26.2938 18.4271C28.1667 18.4271 29.7526 19.0923 31.0516 20.4227C32.3505 21.7532 33 23.3775 33 25.2958C33 27.2141 32.3505 28.8385 31.0516 30.169C29.7526 31.4994 28.1667 32.1646 26.2938 32.1646ZM24.9344 28.4518L29.1938 25.203L24.9344 21.9543V28.4518Z" fill="currentcolor"/>
+</svg></div><div>Resource Center</div></div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="/blog" class="button page-nav-links w-inline-block"><div class="nav-link-icon-wrapper"><div class="icon nav-link-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <path d="M5.34961 28V11C5.34961 8.98416 6.98416 7.34961 9 7.34961H20.084V8.65039H9C7.70213 8.65039 6.65039 9.70213 6.65039 11V28C6.65039 29.2979 7.70213 30.3496 9 30.3496H27C28.2979 30.3496 29.3496 29.2979 29.3496 28V17.9277H30.6504V28C30.6504 30.0158 29.0158 31.6504 27 31.6504H9C6.98416 31.6504 5.34961 30.0158 5.34961 28Z" fill="currentcolor"/>
+  <path d="M15.5 14.3496V15.6504H6V14.3496H15.5Z" fill="currentcolor"/>
+  <path d="M18.4678 19.56V14.87L29.2978 4L34.0078 8.71L23.1378 19.57L18.4678 19.56ZM29.2978 5.81L19.7178 15.4V18.28H22.6078L32.1878 8.71L29.2978 5.81Z" fill="currentcolor"/>
+</svg></div><div>Blogs</div></div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="/resources/customers" class="button page-nav-links w-inline-block"><div class="nav-link-icon-wrapper"><div class="icon nav-link-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+  <path d="M22.3477 4.99902C22.3477 4.25344 21.7436 3.64941 20.998 3.64941H4.99805C4.25246 3.64941 3.64844 4.25344 3.64844 4.99902V27.999C3.64844 28.7446 4.25246 29.3486 4.99805 29.3486H20.998C21.7436 29.3486 22.3477 28.7446 22.3477 27.999V26.999H23.6484V27.999C23.6484 29.4626 22.4616 30.6494 20.998 30.6494H4.99805C3.53449 30.6494 2.34766 29.4626 2.34766 27.999V4.99902C2.34766 3.53547 3.53449 2.34863 4.99805 2.34863H20.998C22.4616 2.34863 23.6484 3.53547 23.6484 4.99902V5.49902H22.3477V4.99902Z" fill="currentcolor"/>
+  <path d="M26.168 15.9092C26.168 11.8996 22.9177 8.6495 18.9082 8.64941C14.8986 8.64941 11.6484 11.8996 11.6484 15.9092C11.6485 19.9187 14.8987 23.1689 18.9082 23.1689C22.9177 23.1689 26.1679 19.9186 26.168 15.9092ZM27.4678 15.9092C27.4677 20.6366 23.6356 24.4687 18.9082 24.4688C14.1807 24.4688 10.3477 20.6367 10.3477 15.9092C10.3477 11.1816 14.1806 7.34863 18.9082 7.34863C23.6357 7.34872 27.4678 11.1817 27.4678 15.9092Z" fill="currentcolor"/>
+  <path d="M29.6973 25.4297L29.2383 25.8896L28.7783 26.3486L24.248 21.8193L25.168 20.8994L29.6973 25.4297Z" fill="currentcolor"/>
+</svg></div><div>Case Studies</div></div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="/resources/ebooks" class="button page-nav-links w-inline-block"><div class="nav-link-icon-wrapper"><div class="icon nav-link-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="29" viewBox="0 0 22 29" fill="none">
+  <path d="M18.6504 0C20.1139 2.57669e-07 21.3008 1.18684 21.3008 2.65039V25.6504C21.3008 27.1139 20.1139 28.3008 18.6504 28.3008H2.65039C1.18684 28.3008 8.05204e-09 27.1139 0 25.6504V2.65039C2.25461e-07 1.18684 1.18684 1.61041e-08 2.65039 0H18.6504ZM1.30078 25.6504C1.30078 26.396 1.90481 27 2.65039 27H18.6504C19.396 27 20 26.396 20 25.6504V22.3047H1.30078V25.6504ZM10.6523 23.6523C11.2046 23.6523 11.6523 24.1001 11.6523 24.6523C11.6523 25.2046 11.2046 25.6523 10.6523 25.6523C10.1001 25.6523 9.65234 25.2046 9.65234 24.6523C9.65234 24.1001 10.1001 23.6523 10.6523 23.6523ZM2.65039 1.30078C1.90481 1.30078 1.30078 1.90481 1.30078 2.65039V21.0039H20V2.65039C20 1.90481 19.396 1.30078 18.6504 1.30078H2.65039ZM15 15.9961H6V14.6953H15V15.9961ZM15 11.6484H6V10.3477H15V11.6484ZM15 7.30078H6V6H15V7.30078Z" fill="currentcolor"/>
+</svg></div><div>E-books</div></div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="#" class="button page-nav-links hide w-inline-block"><div>Long Form Guides</div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="#" class="button page-nav-links hide w-inline-block"><div>Podcasts</div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a></div></div><div data-w-tab="Tab 2" class="nav-tab-planes w-tab-pane"><div class="nav-tab-plan-wrapper"><a href="#" class="button page-nav-links w-inline-block"><div>Controls</div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="#" class="button page-nav-links w-inline-block"><div>Management Reporting</div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="#" class="button page-nav-links w-inline-block"><div>Record to Report</div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="#" class="button page-nav-links w-inline-block"><div>Procure to Pay</div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="#" class="button page-nav-links w-inline-block"><div>Order to Cash</div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a></div></div></div></div><div class="nav-2nd-col"><div class="blog-banner-wrapper"><div class="heading-h4">What’s New at Bluecopa</div><a href="https://bit.ly/45Oe1Ze" class="blog-banner w-inline-block"><div class="nav-banner-image-wrapper"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image.webp" loading="lazy" sizes="100vw" srcset="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image-p-500.webp 500w, https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image-p-800.webp 800w, https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image-p-1080.webp 1080w, https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image-p-1600.webp 1600w, https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image.webp 1964w" alt="" class="nav-banner-image"/></div><div class="nav-banner-content"><div class="nav-banner-header"><div class="text-size-medium">Bluecopa Raises $7.5M Series A to Build Autonomous Finance for Enterprises</div></div><div class="button is-link"><div class="text-size-cta">Read More</div><div class="icon pt-4px w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M5.66406 3.33332L10.3307 7.99999L5.66406 12.6667" stroke="currentcolor" stroke-width="1.5" stroke-linecap="square"/>
+</svg></div></div></div></a></div></div></div><div class="mobile-nav"><div data-hover="false" data-delay="0" class="mobile-nav-dd w-dropdown"><div class="mobile-nav-toggle w-dropdown-toggle"><div class="mobile-nav-header"><div class="dropdown-chevron w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div><div class="text-size-medium">Resources</div></div><div class="text-size-label">Articles, insights, and guides for finance leaders.</div></div><nav class="nav-mobile-navigation w-dropdown-list"><a href="/resources" class="button page-nav-links w-inline-block"><div class="text-size-cta">Resource Center</div><div class="dropdown-chevron mobile-nav-link w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></a><a href="/blog" class="button page-nav-links w-inline-block"><div class="text-size-cta">Blogs</div><div class="dropdown-chevron mobile-nav-link w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></a><a href="/resources/customers" class="button page-nav-links w-inline-block"><div class="text-size-cta">Case Studies</div><div class="dropdown-chevron mobile-nav-link w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></a><a href="/resources/ebooks" class="button page-nav-links w-inline-block"><div class="text-size-cta">E-books</div><div class="dropdown-chevron mobile-nav-link w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></a></nav></div></div></div></div></div></div><div class="navbar_menu-dropdown tablet-hide"><div class="navbar_dropdwn-toggle"><div>Company</div><div class="dropdown-chevron w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></div><div class="navbar_dropdown-list"><div class="nav-dd-wrapper"><div class="container main-decoration nav-container-150rem"><div class="container-line"></div><div class="container-line"></div></div><div class="container nav nav-container-150rem"><div class="nav-container"><div id="w-node-_4ddc9215-8dd0-45c4-12c8-1fbc480320e3-f6efcd16" data-current="Tab 1" data-easing="ease-in-out" data-duration-in="200" data-duration-out="0" class="nav-tabs w-tabs"><div class="nav-tab-menu w-tab-menu"><a data-w-tab="Tab 1" class="sub-nav-dd w-inline-block w-tab-link w--current"><div class="sub-nav-toggle"><div class="sub-nav-header"><div class="heading-h4">Company</div><div class="icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+  <path d="M7.08594 4.16665L12.9193 9.99998L7.08594 15.8333" stroke="currentcolor" stroke-width="1.875" stroke-linecap="square"/>
+</svg></div></div><div class="sub-nav-subheading"><div class="text-size-medium">We are building an AI-native finance operations platform for CFOs</div></div></div></a><a data-w-tab="Tab 2" class="sub-nav-dd w-inline-block w-tab-link"></a></div><div class="nav-tab-content w-tab-content"><div data-w-tab="Tab 1" class="nav-tab-planes w-tab-pane w--tab-active"><div class="nav-tab-plan-wrapper"><a href="/about" class="button page-nav-links w-inline-block"><div class="nav-link-icon-wrapper"><div class="icon nav-link-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <path d="M32.4775 32.4768C32.5437 32.7143 32.4701 32.9689 32.2871 33.134C32.1041 33.2991 31.8437 33.3462 31.6143 33.2561L23.873 30.2151L24.3477 29.0051L30.875 31.5686L28.7832 24.054L30.0352 23.7043L32.4775 32.4768Z" fill="currentcolor"/>
+  <path d="M18.4199 15.8877V26.3936H17.1191V15.8877H18.4199Z" fill="currentcolor"/>
+  <path d="M17.7706 12.4576C18.0382 12.4576 18.2551 12.2345 18.2551 11.9592C18.2551 11.684 18.0382 11.4609 17.7706 11.4609C17.503 11.4609 17.2861 11.684 17.2861 11.9592C17.2861 12.2345 17.503 12.4576 17.7706 12.4576Z" fill="currentcolor"/>
+  <path d="M18.0049 11.959C18.0047 11.8153 17.8933 11.7109 17.7705 11.7109C17.6477 11.711 17.5363 11.8153 17.5361 11.959C17.5361 12.1028 17.6476 12.208 17.7705 12.208C17.8934 12.208 18.0049 12.1028 18.0049 11.959ZM18.5049 11.959C18.5049 12.3656 18.1827 12.708 17.7705 12.708C17.3583 12.708 17.0361 12.3655 17.0361 11.959C17.0363 11.5525 17.3584 11.211 17.7705 11.2109C18.1826 11.2109 18.5047 11.5525 18.5049 11.959Z" fill="currentcolor"/>
+  <path d="M30.1602 18.106C30.16 11.0147 24.5798 5.30245 17.7295 5.30225C10.8796 5.30225 5.29883 11.0245 5.29883 18.1167C5.29885 25.2082 10.879 30.9214 17.7295 30.9214C20.1238 30.9213 22.3557 30.2217 24.2549 29.0181L24.9502 30.1167C22.8527 31.4459 20.3814 32.2211 17.7295 32.2212C10.1267 32.2212 3.99807 25.8914 3.99805 18.1167C3.99805 10.3426 10.126 4.00146 17.7295 4.00146C25.332 4.00167 31.4598 10.3315 31.46 18.106C31.46 20.4313 30.9099 22.6175 29.9482 24.5522L29.3662 24.2622L28.7842 23.9731C29.6595 22.2121 30.1602 20.2239 30.1602 18.106Z" fill="currentcolor"/>
+</svg></div><div>About Us</div></div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="/press" class="button page-nav-links w-inline-block"><div class="nav-link-icon-wrapper"><div class="icon nav-link-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <path d="M29.9443 7.71118C29.9443 6.96571 29.3402 6.36175 28.5947 6.36157H20.0576V5.06079H28.5947C30.0581 5.06097 31.2441 6.24774 31.2441 7.71118V16.2483H29.9443V7.71118Z" fill="currentcolor"/>
+  <path d="M30.5527 5.74951L31.0117 6.20947L11.6045 25.6167L11.1445 25.1577L10.6846 24.6978L30.0928 5.28955L30.5527 5.74951Z" fill="currentcolor"/>
+  <path d="M4.99805 28.6792V7.65186C4.99805 6.1883 6.18488 5.00146 7.64844 5.00146H14.1621V6.30225H7.64844C6.90285 6.30225 6.29883 6.90627 6.29883 7.65186V28.6792C6.29883 29.4248 6.90285 30.0288 7.64844 30.0288H28.6758C29.4214 30.0288 30.0254 29.4248 30.0254 28.6792V22.1362H31.3262V28.6792C31.3262 30.1428 30.1393 31.3296 28.6758 31.3296H7.64844C6.18488 31.3296 4.99805 30.1428 4.99805 28.6792Z" fill="currentcolor"/>
+</svg></div><div>Press Release</div></div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="#" class="button page-nav-links hide w-inline-block"><div>Long Form Guides</div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="#" class="button page-nav-links hide w-inline-block"><div>Podcasts</div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a></div></div><div data-w-tab="Tab 2" class="nav-tab-planes w-tab-pane"><div class="nav-tab-plan-wrapper"><a href="#" class="button page-nav-links w-inline-block"><div>Controls</div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="#" class="button page-nav-links w-inline-block"><div>Management Reporting</div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="#" class="button page-nav-links w-inline-block"><div>Record to Report</div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="#" class="button page-nav-links w-inline-block"><div>Procure to Pay</div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a href="#" class="button page-nav-links w-inline-block"><div>Order to Cash</div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a></div></div></div></div><div class="nav-2nd-col"><div class="blog-banner-wrapper"><div class="heading-h4">What’s New at Bluecopa</div><a href="https://bit.ly/45Oe1Ze" class="blog-banner w-inline-block"><div class="nav-banner-image-wrapper"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image.webp" loading="lazy" sizes="100vw" srcset="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image-p-500.webp 500w, https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image-p-800.webp 800w, https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image-p-1080.webp 1080w, https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image-p-1600.webp 1600w, https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image.webp 1964w" alt="" class="nav-banner-image"/></div><div class="nav-banner-content"><div class="nav-banner-header"><div class="text-size-medium">Bluecopa Raises $7.5M Series A to Build Autonomous Finance for Enterprises</div></div><div class="button is-link"><div class="text-size-cta">Read More</div><div class="icon pt-4px w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M5.66406 3.33332L10.3307 7.99999L5.66406 12.6667" stroke="currentcolor" stroke-width="1.5" stroke-linecap="square"/>
+</svg></div></div></div></a></div></div></div><div class="mobile-nav"><div data-hover="false" data-delay="0" class="mobile-nav-dd w-dropdown"><div class="mobile-nav-toggle w-dropdown-toggle"><div class="mobile-nav-header"><div class="dropdown-chevron w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div><div class="text-size-medium">Resources</div></div><div class="text-size-label">Articles, insights, and guides for finance leaders.</div></div><nav class="nav-mobile-navigation w-dropdown-list"><a href="/resources" class="button page-nav-links w-inline-block"><div class="text-size-cta">Resource Center</div><div class="dropdown-chevron mobile-nav-link w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></a><a href="/blog" class="button page-nav-links w-inline-block"><div class="text-size-cta">Blogs</div><div class="dropdown-chevron mobile-nav-link w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></a><a href="/resources/customers" class="button page-nav-links w-inline-block"><div class="text-size-cta">Case Studies</div><div class="dropdown-chevron mobile-nav-link w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></a><a href="/resources/ebooks" class="button page-nav-links w-inline-block"><div class="text-size-cta">E-books</div><div class="dropdown-chevron mobile-nav-link w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></a></nav></div></div></div></div></div></div><div class="mobile-nav-banner"><a href="https://bit.ly/45Oe1Ze" class="blog-banner w-inline-block"><div class="heading-h4 is-banner-heading">What’s New at Bluecopa</div><div class="nav-banner-image-wrapper"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image.webp" loading="lazy" sizes="100vw" srcset="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image-p-500.webp 500w, https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image-p-800.webp 800w, https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image-p-1080.webp 1080w, https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image-p-1600.webp 1600w, https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6964782d8f4836085929a512_d360ad047572a5b05a23f645f0c8db8f_Nav%20Banner%20Image.webp 1964w" alt="" class="nav-banner-image"/></div><div class="nav-banner-content"><div class="nav-banner-header"><div class="text-size-medium">Bluecopa Raises $7.5M Series A to Build Autonomous Finance for Enterprises</div></div><div class="button is-link"><div class="text-size-cta">Read More</div><div class="icon pt-4px w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M5.66406 3.33332L10.3307 7.99999L5.66406 12.6667" stroke="currentcolor" stroke-width="1.5" stroke-linecap="square"/>
+</svg></div></div></div></a></div></nav><div id="w-node-_54c1fb8f-3dd1-01e3-3671-820ff6efcd45-f6efcd16" class="navbar2_button-wrapper"><a href="/demo" class="button is-nav-button w-button">Book a demo</a><div class="navbar2_menu-button w-nav-button"><div class="menu-icon2"><div class="menu-icon2_line-top"></div><div class="menu-icon2_line-middle"><div class="menu-icon2_line-middle-inner"></div></div><div class="menu-icon2_line-bottom"></div></div></div></div></div></div></div></div><main class="main-wrapper"><div class="container main-decoration"><div class="container-line"></div><div class="container-line"></div></div><div class="integrations-hero-section"><div class="container"><div class="integration-hero-container"><div class="integration-h1-wrapper"><h1 class="heading-h2 is-mobile-h1">Integrate all your siloed systems and let insights tell the real story</h1><div>Gather real-time data seamlessly from 200+ connectors across ERP, OMS, Accounting, Payments, Billing &amp; more and make decisions faster with better automations.</div><a href="/demo" class="button is-icon w-inline-block"><div>Book a demo</div><div class="w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="white"/>
+</svg></div></a></div></div></div><div class="integrations-background-lottie mobile-hide" data-w-id="b5a3d51a-f0b1-a6c6-8f92-536f14ad1f1c" data-animation-type="lottie" data-src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a209_lines%20lottie%202890.json" data-loop="1" data-direction="1" data-autoplay="1" data-is-ix2-target="0" data-renderer="svg" data-default-duration="0" data-duration="26.45"></div></div><div class="integration-tabs-section"><div class="container"><div id="integration-tab-container" class="integration-tabs-container"><div class="integrations-category-header"><div class="heading-h4">Categories</div></div><div data-current="All" data-easing="ease" data-duration-in="300" data-duration-out="100" class="integrations-tabs-wrapper w-tabs"><div class="integrations-tabs-menu tablet-hide w-tab-menu"><a data-w-tab="All" class="integrations-tabs-toggle w-inline-block w-tab-link w--current"><div class="text-size-medium">All</div><div class="icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a data-w-tab="ERP" class="integrations-tabs-toggle w-inline-block w-tab-link"><div class="text-size-medium">ERP</div><div class="icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a data-w-tab="OMS" class="integrations-tabs-toggle w-inline-block w-tab-link"><div class="text-size-medium">OMS</div><div class="icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a data-w-tab="CRM" class="integrations-tabs-toggle w-inline-block w-tab-link"><div class="text-size-medium">CRM</div><div class="icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a data-w-tab="Marketing Automation" class="integrations-tabs-toggle w-inline-block w-tab-link"><div class="text-size-medium">Marketing Automation</div><div class="icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a data-w-tab="HRM" class="integrations-tabs-toggle w-inline-block w-tab-link"><div class="text-size-medium">HRM</div><div class="icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a data-w-tab="BI" class="integrations-tabs-toggle w-inline-block w-tab-link"><div class="text-size-medium">BI</div><div class="icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a data-w-tab="Payments &amp; Billing" class="integrations-tabs-toggle w-inline-block w-tab-link"><div class="text-size-medium">Payments &amp; Billing</div><div class="icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a data-w-tab="Datalakes &amp; Databases" class="integrations-tabs-toggle w-inline-block w-tab-link"><div class="text-size-medium">Data lakes &amp; databases</div><div class="icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a><a data-w-tab="Spreadsheets" class="integrations-tabs-toggle is-last w-inline-block w-tab-link"><div class="text-size-medium">Spreadsheets</div><div class="icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a></div><div class="integrations-tab-content w-tab-content"><div data-w-tab="All" class="integrations-tab-pane w-tab-pane w--tab-active"><div class="integration-all-category"><div class="inetegrantion-tab-plane-container"><h2 class="heading-h3 integrations-category-heading">ERP &amp; Accounting</h2><div class="integration-line-content"><div class="text-size-medium">Seamlessly connect your ERP &amp; Accounting systems to get real-time insights into key business aspects.</div><div class="text-size-medium">Connect ERP/GL sources with Bluecopa and confidently answer questions around runway, burn, and profitability.</div></div><div class="integrations-logo-wrapper"><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2ec_64417854e2fdb21d5894c7ae_Ellipse%2017.svg" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">Xero</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2ed_64417854e2fdb28aa994c7b3_NetSuite%20-%20jpeg%200.svg" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">Netsuite</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2eb_64417854e2fdb279d094c7ab_Zoho%20Books%20-%20png%202.svg" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">Zoho Books</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2e3_64417854e2fdb233fc94c7b4_David%20Fox%20-%20png%200.svg" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">Quickbooks</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2e2_64417854e2fdb226b594c7b6_Sage%20Intacct%20-%20png%200.svg" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">Sage Intacct</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2e4_6448dd7bec910c714ec94963_Group%2047.svg" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">SAP</div></div></div></div></div><div class="inetegrantion-tab-plane-container"><h2 class="heading-h3 integrations-category-heading"><strong>Order Management System (OMS)</strong></h2><div class="integration-line-content"><div class="text-size-medium">Order Management System (OMS) captures constantly modifying information around the orders created, canceled, returned and refunded.</div><div class="text-size-medium">Connect OMS with Bluecopa to bring accurate, real-time orders and logistics information to build future-ready financial reports.</div></div><div class="integrations-logo-wrapper"><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2e7_64417854e2fdb2a29394c7b0_Shopify.com%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Shopify</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2e5_64417854e2fdb2719194c7ba_Magento%20Commerce%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Magento</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2e8_64417855e2fdb2515994c7d0_BigCommerce%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">BigCommerce</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2e6_64417854e2fdb2d93e94c7bc_WooCommerce%20-%20jpeg%202.svg" alt="" class="integrations-logoimage"/><div class="heading-h4"><strong>WooCommerce</strong></div></div></div></div></div><div class="inetegrantion-tab-plane-container"><h2 class="heading-h3 integrations-category-heading"><strong>Customer Relationship Management (CRM)</strong></h2><div class="integration-line-content"><div class="text-size-medium">CRM captures a lot of real-time information sensitive to the Finance model like revenue, deals won/lost, team performance, commissions, accruals etc.</div><div class="text-size-medium">Connect Bluecopa with your CRM and answer questions around leads, deals, pipeline and booked revenue with confidence.</div></div><div class="integrations-logo-wrapper"><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2ef_64417854e2fdb2829f94c7a9_HubSpot%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Hubspot</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2e9_64417854e2fdb269ef94c7c5_Pipedrive%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Pipedrive</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2ea_64417854e2fdb2102094c7c1_Salesforce%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Salesforce</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2ee_64417854e2fdb2345194c7af_Zoho%20-%20png%201.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Zoho CRM</div></div></div></div></div><div class="inetegrantion-tab-plane-container"><h2 class="heading-h3 integrations-category-heading">Marketing Automation</h2><div class="integration-line-content"><div class="text-size-medium">Marketing teams are constantly monitoring key metrics like Websites visits, Conversion rates, CPC, Repeat customer rate etc.. to improve Sales.</div><div class="text-size-medium">Connect Bluecopa with your Marketing stack to improve CAC, RoAS, pipeline and increase revenue.</div></div><div class="integrations-logo-wrapper"><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2f2_64417854e2fdb2102d94c7c7_LinkedIn%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">LinkedIn Ads</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/694960c496b06e1193c5d19b_Search%20Ads.avif" alt="" class="integrations-logoimage"/><div class="heading-h4">Search Ads</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/694960c472543146a2184d2e_Media%20Ads.avif" alt="" class="integrations-logoimage"/><div class="heading-h4">Social Ads</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/694960c472543146a2184d2e_Media%20Ads.avif" alt="" class="integrations-logoimage"/><div class="heading-h4">Media Ads</div></div></div></div></div><div class="inetegrantion-tab-plane-container"><h2 class="heading-h3 integrations-category-heading"><strong>Human Resource Management (HRM)</strong></h2><div class="integration-line-content"><div class="text-size-medium">Modern HRIS needs a helping hand in interpreting data to understand the impact of hiring and team building on budgets and spending within the organization.</div><div class="text-size-medium">Bring all people data from your HRIS within Bluecopa for accurate growth plans around headcount, cost, and revenue per employee.</div></div><div class="integrations-logo-wrapper"><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2fc_64417854e2fdb2450f94c7bb_Workday%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Workday</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2fb_64417854e2fdb25bbe94c7b5_BambooHR%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Bamboo HR</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2fe_64417854e2fdb2405994c7ad_ADP%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">ADP</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2fd_64417854e2fdb2d95c94c7c8_Darwinbox%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Darwinbox</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a302_64417854e2fdb23d6994c7ca_Gusto%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Gusto</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2ff_64417855e2fdb2088694c7cf_Keka%20HR%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Keka HR</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a303_64417854e2fdb2511094c7cd_Zenefits%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Zenefits</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a300_64417854e2fdb2913194c7c0_Rippling%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Rippling</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2ee_64417854e2fdb2345194c7af_Zoho%20-%20png%201.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Zoho People</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a301_64417855e2fdb2787b94c7d9_PeopleStrong%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Peoplestrong</div></div></div></div></div><div class="inetegrantion-tab-plane-container"><h2 class="heading-h3 integrations-category-heading">Business Intelligence (BI) Tool</h2><div class="integration-line-content"><div class="text-size-medium">Want metrics from existing dashboards?</div><div class="text-size-medium">Import data from BI dashboards into Bluecopa for enhanced reporting &amp; faster decision-making.</div></div><div class="integrations-logo-wrapper"><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a31b_64417854e2fdb236ca94c7c9_Tableau%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Tableau</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a309_64417855e2fdb298b394c7e0_Looker%20-%20jpeg%201%20(2).svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Looker</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a31a_64417854e2fdb24c1494c7c6_Metabase%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Metabase</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a31c_64417855e2fdb2c0ce94c7d7_powerbi.com%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">PowerBI</div></div></div></div></div><div class="inetegrantion-tab-plane-container"><h2 class="heading-h3 integrations-category-heading">Payments &amp; Billing</h2><div class="integration-line-content"><div class="text-size-medium">Multiple currencies, multiple transactions.</div><div class="text-size-medium">Connect your payments engine with Bluecopa to get accurate foresight into your collections, receivables, and liquidity plans.</div></div><div class="integrations-logo-wrapper"><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a307_64417854e2fdb276ef94c7be_PayPal%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Paypal</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a306_64417854e2fdb2d27394c7b7_Chargebee%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Chargebee</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a304_64417854e2fdb2eaed94c7a5_Stripe%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Stripe</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a305_64417855e2fdb2749394c7df_Squarespace%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Square</div></div></div></div></div><div class="inetegrantion-tab-plane-container"><h2 class="heading-h3 integrations-category-heading"><strong>Data lakes &amp; Databases</strong></h2><div class="integration-line-content"><div class="text-size-medium">Outdated data is still the single biggest reason for business degrowth.</div><div class="text-size-medium">Make decisions for tomorrow, with the context of today, by connecting your databases to capture real-time data and updates.</div></div><div class="integrations-logo-wrapper"><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a316_64417855e2fdb252fe94c7db_Oracle%20MySQL%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">MySQL</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a309_64417855e2fdb298b394c7e0_Looker%20-%20jpeg%201%20(2).svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Snowflake</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a30a_64417854e2fdb2718194c7a8_ADP%20-%20jpeg%202.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">GCS</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a315_64417854e2fdb202ac94c7ac_Amazon%20Web%20Services%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">AWS Redshift</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a308_64417855e2fdb27cec94c7de_Databricks%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Databricks</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a313_64417855e2fdb2165e94c7d8_PostgreSQL%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">PostgreSQL</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a30b_64417854e2fdb2197994c7c2_bigquery.com%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Google Drive</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a317_64417854e2fdb2f40f94c7bf_Google%20-%20png%200-1.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Google Drive</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a314_64417855e2fdb26e7094c7da_ClickHouse%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Clickhouse</div></div></div></div></div><div class="inetegrantion-tab-plane-container"><h2 class="heading-h3 integrations-category-heading"><strong>Spreadsheets</strong></h2><div class="integration-line-content"><div class="text-size-medium">Eliminate manual errors and save time.</div><div class="text-size-medium">Connect your existing Google Sheets and Excel to automate data capture better and visualize your predictions.</div></div><div class="integrations-logo-wrapper"><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a318_64417854e2fdb266cf94c7bd_Gusto%20-%20jpeg%202.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">MS Excel</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a319_64417854e2fdb2a5ec94c7ce_Keka%20HR%20-%20jpeg%202.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Google Sheets</div></div></div></div></div></div></div><div data-w-tab="ERP" class="integrations-tab-pane w-tab-pane"><div class="inetegrantion-tab-plane-container"><h2 class="heading-h3 integrations-category-heading">ERP &amp; Accounting</h2><div class="integration-line-content"><div class="text-size-medium">Seamlessly connect your ERP &amp; Accounting systems to get real-time insights into key business aspects.</div><div class="text-size-medium">Connect ERP/GL sources with Bluecopa and confidently answer questions around runway, burn, and profitability.</div></div><div class="integrations-logo-wrapper"><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2ec_64417854e2fdb21d5894c7ae_Ellipse%2017.svg" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">Xero</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2ed_64417854e2fdb28aa994c7b3_NetSuite%20-%20jpeg%200.svg" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">Netsuite</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2eb_64417854e2fdb279d094c7ab_Zoho%20Books%20-%20png%202.svg" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">Zoho Books</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2e3_64417854e2fdb233fc94c7b4_David%20Fox%20-%20png%200.svg" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">Quickbooks</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2e2_64417854e2fdb226b594c7b6_Sage%20Intacct%20-%20png%200.svg" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">Sage Intacct</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2e4_6448dd7bec910c714ec94963_Group%2047.svg" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">SAP</div></div></div></div></div></div><div data-w-tab="OMS" class="integrations-tab-pane w-tab-pane"><div class="inetegrantion-tab-plane-container"><h2 class="heading-h3 integrations-category-heading"><strong>Order Management System (OMS)</strong></h2><div class="integration-line-content"><div class="text-size-medium">Order Management System (OMS) captures constantly modifying information around the orders created, canceled, returned and refunded.</div><div class="text-size-medium">Connect OMS with Bluecopa to bring accurate, real-time orders and logistics information to build future-ready financial reports.</div></div><div class="integrations-logo-wrapper"><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2e7_64417854e2fdb2a29394c7b0_Shopify.com%20-%20png%200.svg" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">Shopify</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2e5_64417854e2fdb2719194c7ba_Magento%20Commerce%20-%20jpeg%200.svg" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">Magento</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2e8_64417855e2fdb2515994c7d0_BigCommerce%20-%20jpeg%200.svg" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">BigCommerce</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2e6_64417854e2fdb2d93e94c7bc_WooCommerce%20-%20jpeg%202.svg" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4"><strong>WooCommerce</strong></div></div></div></div></div></div><div data-w-tab="CRM" class="integrations-tab-pane w-tab-pane"><div class="inetegrantion-tab-plane-container"><h2 class="heading-h3 integrations-category-heading"><strong>Customer Relationship Management (CRM)</strong></h2><div class="integration-line-content"><div class="text-size-medium">CRM captures a lot of real-time information sensitive to the Finance model like revenue, deals won/lost, team performance, commissions, accruals etc.</div><div class="text-size-medium">Connect Bluecopa with your CRM and answer questions around leads, deals, pipeline and booked revenue with confidence.</div></div><div class="integrations-logo-wrapper"><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2ef_64417854e2fdb2829f94c7a9_HubSpot%20-%20png%200.svg" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">Hubspot</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2e9_64417854e2fdb269ef94c7c5_Pipedrive%20-%20png%200.svg" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">Pipedrive</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2ea_64417854e2fdb2102094c7c1_Salesforce%20-%20jpeg%200.svg" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">Salesforce</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2ee_64417854e2fdb2345194c7af_Zoho%20-%20png%201.svg" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">Zoho CRM</div></div></div></div></div></div><div data-w-tab="Marketing Automation" class="integrations-tab-pane w-tab-pane"><div class="inetegrantion-tab-plane-container"><h2 class="heading-h3 integrations-category-heading">Marketing Automation</h2><div class="integration-line-content"><div class="text-size-medium">Marketing teams are constantly monitoring key metrics like Websites visits, Conversion rates, CPC, Repeat customer rate etc.. to improve Sales.</div><div class="text-size-medium">Connect Bluecopa with your Marketing stack to improve CAC, RoAS, pipeline and increase revenue.</div></div><div class="integrations-logo-wrapper"><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2f2_64417854e2fdb2102d94c7c7_LinkedIn%20-%20png%200.svg" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">LinkedIn Ads</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/694960c496b06e1193c5d19b_Search%20Ads.avif" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">Search Ads</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/694960c472543146a2184d2e_Media%20Ads.avif" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">Social Ads</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/694960c472543146a2184d2e_Media%20Ads.avif" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">Media Ads</div></div></div></div></div></div><div data-w-tab="HRM" class="integrations-tab-pane w-tab-pane"><div class="inetegrantion-tab-plane-container"><h2 class="heading-h3 integrations-category-heading"><strong>Human Resource Management (HRM)</strong></h2><div class="integration-line-content"><div class="text-size-medium">Modern HRIS needs a helping hand in interpreting data to understand the impact of hiring and team building on budgets and spending within the organization.</div><div class="text-size-medium">Bring all people data from your HRIS within Bluecopa for accurate growth plans around headcount, cost, and revenue per employee.</div></div><div class="integrations-logo-wrapper"><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2fc_64417854e2fdb2450f94c7bb_Workday%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Workday</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2fb_64417854e2fdb25bbe94c7b5_BambooHR%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Bamboo HR</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2fe_64417854e2fdb2405994c7ad_ADP%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">ADP</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2fd_64417854e2fdb2d95c94c7c8_Darwinbox%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Darwinbox</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a302_64417854e2fdb23d6994c7ca_Gusto%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Gusto</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2ff_64417855e2fdb2088694c7cf_Keka%20HR%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Keka HR</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a303_64417854e2fdb2511094c7cd_Zenefits%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Zenefits</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a300_64417854e2fdb2913194c7c0_Rippling%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Rippling</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2ee_64417854e2fdb2345194c7af_Zoho%20-%20png%201.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Zoho People</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a301_64417855e2fdb2787b94c7d9_PeopleStrong%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Peoplestrong</div></div></div></div></div></div><div data-w-tab="BI" class="integrations-tab-pane w-tab-pane"><div class="inetegrantion-tab-plane-container"><h2 class="heading-h3 integrations-category-heading">Business Intelligence (BI) Tool</h2><div class="integration-line-content"><div class="text-size-medium">Want metrics from existing dashboards?</div><div class="text-size-medium">Import data from BI dashboards into Bluecopa for enhanced reporting &amp; faster decision-making.</div></div><div class="integrations-logo-wrapper"><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a31b_64417854e2fdb236ca94c7c9_Tableau%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Tableau</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a309_64417855e2fdb298b394c7e0_Looker%20-%20jpeg%201%20(2).svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Looker</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a31a_64417854e2fdb24c1494c7c6_Metabase%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Metabase</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a31c_64417855e2fdb2c0ce94c7d7_powerbi.com%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">PowerBI</div></div></div></div></div></div><div data-w-tab="Payments &amp; Billing" class="integrations-tab-pane w-tab-pane"><div class="inetegrantion-tab-plane-container"><h2 class="heading-h3 integrations-category-heading">Payments &amp; Billing</h2><div class="integration-line-content"><div class="text-size-medium">Multiple currencies, multiple transactions.</div><div class="text-size-medium">Connect your payments engine with Bluecopa to get accurate foresight into your collections, receivables, and liquidity plans.</div></div><div class="integrations-logo-wrapper"><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a307_64417854e2fdb276ef94c7be_PayPal%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Paypal</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a306_64417854e2fdb2d27394c7b7_Chargebee%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Chargebee</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a304_64417854e2fdb2eaed94c7a5_Stripe%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Stripe</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a305_64417855e2fdb2749394c7df_Squarespace%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Square</div></div></div></div></div></div><div data-w-tab="Datalakes &amp; Databases" class="integrations-tab-pane w-tab-pane"><div class="inetegrantion-tab-plane-container"><h2 class="heading-h3 integrations-category-heading"><strong>Datalakes &amp; Databases</strong></h2><div class="integration-line-content"><div class="text-size-medium">Outdated data is still the single biggest reason for business degrowth.</div><div class="text-size-medium">Make decisions for tomorrow, with the context of today, by connecting your databases to capture real-time data and updates.</div></div><div class="integrations-logo-wrapper"><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a316_64417855e2fdb252fe94c7db_Oracle%20MySQL%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">MySQL</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a309_64417855e2fdb298b394c7e0_Looker%20-%20jpeg%201%20(2).svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Snowflake</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a30a_64417854e2fdb2718194c7a8_ADP%20-%20jpeg%202.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">GCS</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a315_64417854e2fdb202ac94c7ac_Amazon%20Web%20Services%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">AWS Redshift</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a308_64417855e2fdb27cec94c7de_Databricks%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Databricks</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a313_64417855e2fdb2165e94c7d8_PostgreSQL%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">PostgreSQL</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a30b_64417854e2fdb2197994c7c2_bigquery.com%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Google Drive</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a317_64417854e2fdb2f40f94c7bf_Google%20-%20png%200-1.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Google Drive</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a314_64417855e2fdb26e7094c7da_ClickHouse%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Clickhouse</div></div></div></div></div></div><div data-w-tab="Spreadsheets" class="integrations-tab-pane w-tab-pane"><div class="inetegrantion-tab-plane-container"><h2 class="heading-h3 integrations-category-heading"><strong>Datalakes &amp; Databases</strong></h2><div class="integration-line-content"><div class="text-size-medium">Eliminate manual errors and save time.</div><div class="text-size-medium">Connect your existing Google Sheets and Excel to automate data capture better and visualize your predictions.</div></div><div class="integrations-logo-wrapper"><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a318_64417854e2fdb266cf94c7bd_Gusto%20-%20jpeg%202.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">MS Excel</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a319_64417854e2fdb2a5ec94c7ce_Keka%20HR%20-%20jpeg%202.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Google Sheets</div></div></div></div></div></div></div></div></div><div class="integrations-toc-container"><div class="heading-h4">Categories</div><div class="integrations-mobile-dropdown"><div data-hover="false" data-delay="0" class="integration-category-dropdown w-dropdown"><div id="integration-category-toggle" class="integration-category-toggle w-dropdown-toggle"><div class="w-icon-dropdown-toggle"></div><div id="replace-text" class="text-size-medium">EPR</div></div><nav class="integration-category-navigation w-dropdown-list"><a href="#ERP" class="integration-category-links w-dropdown-link">ERP</a><a href="#OMS" class="integration-category-links w-dropdown-link">OMS</a><a href="#CRM" class="integration-category-links w-dropdown-link">CRM</a><a href="#Marketing-Automation" class="integration-category-links w-dropdown-link">Marketing Automation</a><a href="#HRM" class="integration-category-links w-dropdown-link">HRM</a><a href="#BI" class="integration-category-links w-dropdown-link">BI</a><a href="#Payments-Billing" class="integration-category-links w-dropdown-link">Payments &amp; Billing</a><a href="#Data-lakes-and-Databases" class="integration-category-links w-dropdown-link">Datalakes &amp; Databases</a><a href="#spreadsheets" class="integration-category-links w-dropdown-link">Spreadsheets</a></nav></div></div><div class="integrations-category-header"><div class="integrations-toc-block"><div class="integration-toc-outer"><div class="integrations-toc-header"><div class="integrations-toc-wrap"><a href="#ERP" class="integrations-tabs-toggle w-inline-block"><div class="text-size-medium-2"><div>ERP</div></div><div class="icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentColor"/>
+</svg></div></a><a href="#OMS" class="integrations-tabs-toggle w-inline-block"><div class="text-size-medium-2"><div>OMS</div></div><div class="icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentColor"/>
+</svg></div></a><a href="#CRM" class="integrations-tabs-toggle w-inline-block"><div class="text-size-medium-2"><div>CRM</div></div><div class="icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentColor"/>
+</svg></div></a><a href="#Marketing-Automation" class="integrations-tabs-toggle w-inline-block"><div class="text-size-medium-2"><div>Marketing Automation</div></div><div class="icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentColor"/>
+</svg></div></a><a href="#HRM" class="integrations-tabs-toggle w-inline-block"><div class="text-size-medium-2"><div>HRM</div></div><div class="icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentColor"/>
+</svg></div></a><a href="#BI" class="integrations-tabs-toggle w-inline-block"><div class="text-size-medium-2"><div>BI</div></div><div class="icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentColor"/>
+</svg></div></a><a href="#Payments-Billing" class="integrations-tabs-toggle w-inline-block"><div class="text-size-medium-2"><div>Payments &amp; Billing</div></div><div class="icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentColor"/>
+</svg></div></a><a href="#Data-lakes-and-Databases" class="integrations-tabs-toggle w-inline-block"><div class="text-size-medium-2"><div>Datalakes &amp; Databases</div></div><div class="icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentColor"/>
+</svg></div></a><a href="#spreadsheets" class="integrations-tabs-toggle w-inline-block"><div class="text-size-medium-2"><div>Spreadsheets</div></div><div class="icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentColor"/>
+</svg></div></a></div></div></div><div class="integration-toc-category"><div id="ERP" class="inetegrantion-toc-container is-first"><h2 class="heading-h3 integrations-category-heading">ERP &amp; Accounting</h2><div class="integration-line-content"><div class="text-size-medium">Seamlessly connect your ERP &amp; Accounting systems to get real-time insights into key business aspects.</div><div class="text-size-medium">Connect ERP/GL sources with Bluecopa and confidently answer questions around runway, burn, and profitability.</div></div><div class="integrations-logo-wrapper"><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2ec_64417854e2fdb21d5894c7ae_Ellipse%2017.svg" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">Xero</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2ed_64417854e2fdb28aa994c7b3_NetSuite%20-%20jpeg%200.svg" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">Netsuite</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2eb_64417854e2fdb279d094c7ab_Zoho%20Books%20-%20png%202.svg" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">Zoho Books</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2e3_64417854e2fdb233fc94c7b4_David%20Fox%20-%20png%200.svg" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">Quickbooks</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2e2_64417854e2fdb226b594c7b6_Sage%20Intacct%20-%20png%200.svg" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">Sage Intacct</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2e4_6448dd7bec910c714ec94963_Group%2047.svg" loading="lazy" alt="" class="integrations-logoimage"/><div class="heading-h4">SAP</div></div></div></div></div><div id="OMS" class="inetegrantion-toc-container"><h2 class="heading-h3 integrations-category-heading">Order Management System (OMS)</h2><div class="integration-line-content"><div class="text-size-medium">Order Management System (OMS) captures constantly modifying information around the orders created, canceled, returned and refunded.</div><div class="text-size-medium">Connect OMS with Bluecopa to bring accurate, real-time orders and logistics information to build future-ready financial reports.</div></div><div class="integrations-logo-wrapper"><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2e7_64417854e2fdb2a29394c7b0_Shopify.com%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Shopify</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2e5_64417854e2fdb2719194c7ba_Magento%20Commerce%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Magento</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2e8_64417855e2fdb2515994c7d0_BigCommerce%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">BigCommerce</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2e6_64417854e2fdb2d93e94c7bc_WooCommerce%20-%20jpeg%202.svg" alt="" class="integrations-logoimage"/><div class="heading-h4"><strong>WooCommerce</strong></div></div></div></div></div><div id="CRM" class="inetegrantion-toc-container"><h2 class="heading-h3 integrations-category-heading">Customer Relationship Management (CRM)</h2><div class="integration-line-content"><div class="text-size-medium">CRM captures a lot of real-time information sensitive to the Finance model like revenue, deals won/lost, team performance, commissions, accruals etc.</div><div class="text-size-medium">Connect Bluecopa with your CRM and answer questions around leads, deals, pipeline and booked revenue with confidence.</div></div><div class="integrations-logo-wrapper"><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2ef_64417854e2fdb2829f94c7a9_HubSpot%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Hubspot</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2e9_64417854e2fdb269ef94c7c5_Pipedrive%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Pipedrive</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2ea_64417854e2fdb2102094c7c1_Salesforce%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Salesforce</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2ee_64417854e2fdb2345194c7af_Zoho%20-%20png%201.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Zoho CRM</div></div></div></div></div><div id="Marketing-Automation" class="inetegrantion-toc-container"><h2 class="heading-h3 integrations-category-heading">Marketing Automation</h2><div class="integration-line-content"><div class="text-size-medium">Marketing teams are constantly monitoring key metrics like Websites visits, Conversion rates, CPC, Repeat customer rate etc.. to improve Sales.</div><div class="text-size-medium">Connect Bluecopa with your Marketing stack to improve CAC, RoAS, pipeline and increase revenue.</div></div><div class="integrations-logo-wrapper"><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2f2_64417854e2fdb2102d94c7c7_LinkedIn%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">LinkedIn Ads</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/694960c496b06e1193c5d19b_Search%20Ads.avif" alt="" class="integrations-logoimage"/><div class="heading-h4">Search Ads</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/694960c472543146a2184d2e_Media%20Ads.avif" alt="" class="integrations-logoimage"/><div class="heading-h4">Social Ads</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/694960c472543146a2184d2e_Media%20Ads.avif" alt="" class="integrations-logoimage"/><div class="heading-h4">Media Ads</div></div></div></div></div><div id="HRM" class="inetegrantion-toc-container"><h2 class="heading-h3 integrations-category-heading">Human Resource Management (HRM)</h2><div class="integration-line-content"><div class="text-size-medium">Modern HRIS needs a helping hand in interpreting data to understand the impact of hiring and team building on budgets and spending within the organization.</div><div class="text-size-medium">Bring all people data from your HRIS within Bluecopa for accurate growth plans around headcount, cost, and revenue per employee.</div></div><div class="integrations-logo-wrapper"><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2fc_64417854e2fdb2450f94c7bb_Workday%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Workday</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2fb_64417854e2fdb25bbe94c7b5_BambooHR%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Bamboo HR</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2fe_64417854e2fdb2405994c7ad_ADP%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">ADP</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2fd_64417854e2fdb2d95c94c7c8_Darwinbox%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Darwinbox</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a302_64417854e2fdb23d6994c7ca_Gusto%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Gusto</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2ff_64417855e2fdb2088694c7cf_Keka%20HR%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Keka HR</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a303_64417854e2fdb2511094c7cd_Zenefits%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Zenefits</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a300_64417854e2fdb2913194c7c0_Rippling%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Rippling</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a2ee_64417854e2fdb2345194c7af_Zoho%20-%20png%201.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Zoho People</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a301_64417855e2fdb2787b94c7d9_PeopleStrong%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Peoplestrong</div></div></div></div></div><div id="BI" class="inetegrantion-toc-container"><h2 class="heading-h3 integrations-category-heading">Business Intelligence (BI) Tool</h2><div class="integration-line-content"><div class="text-size-medium">Want metrics from existing dashboards?</div><div class="text-size-medium">Import data from BI dashboards into Bluecopa for enhanced reporting &amp; faster decision-making.</div></div><div class="integrations-logo-wrapper"><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a31b_64417854e2fdb236ca94c7c9_Tableau%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Tableau</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a309_64417855e2fdb298b394c7e0_Looker%20-%20jpeg%201%20(2).svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Looker</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a31a_64417854e2fdb24c1494c7c6_Metabase%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Metabase</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a31c_64417855e2fdb2c0ce94c7d7_powerbi.com%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">PowerBI</div></div></div></div></div><div id="Payments-Billing" class="inetegrantion-toc-container"><h2 class="heading-h3 integrations-category-heading">Payments &amp; Billing</h2><div class="integration-line-content"><div class="text-size-medium">Multiple currencies, multiple transactions.</div><div class="text-size-medium">Connect your payments engine with Bluecopa to get accurate foresight into your collections, receivables, and liquidity plans.</div></div><div class="integrations-logo-wrapper"><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a307_64417854e2fdb276ef94c7be_PayPal%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Paypal</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a306_64417854e2fdb2d27394c7b7_Chargebee%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Chargebee</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a304_64417854e2fdb2eaed94c7a5_Stripe%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Stripe</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a305_64417855e2fdb2749394c7df_Squarespace%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Square</div></div></div></div></div><div id="Data-lakes-and-Databases" class="inetegrantion-toc-container"><h2 class="heading-h3 integrations-category-heading">Datalakes &amp; Databases</h2><div class="integration-line-content"><div class="text-size-medium">Outdated data is still the single biggest reason for business degrowth.</div><div class="text-size-medium">Make decisions for tomorrow, with the context of today, by connecting your databases to capture real-time data and updates.</div></div><div class="integrations-logo-wrapper"><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a316_64417855e2fdb252fe94c7db_Oracle%20MySQL%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">MySQL</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a309_64417855e2fdb298b394c7e0_Looker%20-%20jpeg%201%20(2).svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Snowflake</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a30a_64417854e2fdb2718194c7a8_ADP%20-%20jpeg%202.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">GCS</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a315_64417854e2fdb202ac94c7ac_Amazon%20Web%20Services%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">AWS Redshift</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a308_64417855e2fdb27cec94c7de_Databricks%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Databricks</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a313_64417855e2fdb2165e94c7d8_PostgreSQL%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">PostgreSQL</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a30b_64417854e2fdb2197994c7c2_bigquery.com%20-%20png%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Google Drive</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a317_64417854e2fdb2f40f94c7bf_Google%20-%20png%200-1.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Google Drive</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a314_64417855e2fdb26e7094c7da_ClickHouse%20-%20jpeg%200.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Clickhouse</div></div></div></div></div><div id="spreadsheets" class="inetegrantion-toc-container"><h2 class="heading-h3 integrations-category-heading">Spreadsheets</h2><div class="integration-line-content"><div class="text-size-medium">Eliminate manual errors and save time.</div><div class="text-size-medium">Connect your existing Google Sheets and Excel to automate data capture better and visualize your predictions.</div></div><div class="integrations-logo-wrapper"><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a318_64417854e2fdb266cf94c7bd_Gusto%20-%20jpeg%202.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">MS Excel</div></div></div><div class="integratins-logo-container"><div class="integrations-logo-box"><img loading="lazy" src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a319_64417854e2fdb2a5ec94c7ce_Keka%20HR%20-%20jpeg%202.svg" alt="" class="integrations-logoimage"/><div class="heading-h4">Google Sheets</div></div></div></div></div></div></div></div></div></div></div><section class="final-cta-section"><img src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/6942ce8fafb579017202a1bc_final-cta-background.svg" loading="lazy" alt="" class="final-cta-background"/><div class="container"><div class="final-cta-container"><div class="cta-heading-wrapper"><h2 class="heading-h3">Future-proof your finance operations, today</h2></div><div class="final-cta-subheading"><div class="text-size-medium">Automate complex finance processes and systems. Accelerate decisions with Bluecopa&#x27;s Al-powered, real-time insights.</div></div><a href="/demo" class="button is-secondaryneutral-b0 is-icon w-inline-block"><div class="text-size-cta">Book a demo</div><div class="icon-height-xxsmall w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+  <path d="M12.9355 8.8H0V7.2H12.9355L6.85947 1.124L8 0L16 8L8 16L6.85947 14.876L12.9355 8.8Z" fill="currentcolor"/>
+</svg></div></a></div></div></section></main><footer class="footer"><div class="footer-lines-h _1"></div><div class="footer-lines-h _2"></div><div class="container cc-relative"><div class="footer-container"><div class="footer-1row"><div class="footer-col"><div class="footer-category-title"><div class="text-size-regular">Platform</div></div><div class="footer-links-container"><a href="/platform/order-to-cash" class="footer-regular-link w-inline-block"><div class="text-size-regular">Order to Cash</div></a><a href="/platform/procure-to-pay" class="footer-regular-link w-inline-block"><div class="text-size-regular">Procure to Pay</div></a><a href="/platform/record-to-report" class="footer-regular-link w-inline-block"><div class="text-size-regular">Record to Report</div></a><a href="/platform/management-reporting" class="footer-regular-link w-inline-block"><div class="text-size-regular">Management Reporting</div></a><a href="/platform/data-governance-and-controls" class="footer-regular-link w-inline-block"><div class="text-size-regular">Data Governance and Controls</div></a></div></div><div class="footer-col"><div class="footer-category-title"><div class="text-size-regular">Platform capabilities</div></div><div class="footer-links-container"><a href="/integrations" aria-current="page" class="footer-regular-link w-inline-block w--current"><div class="text-size-regular">Integrations</div></a><a href="/security" class="footer-regular-link w-inline-block"><div class="text-size-regular">Security</div></a><a href="/samyxai" class="footer-regular-link w-inline-block"><div class="text-size-regular">SamyxAI</div></a></div></div><div class="footer-col"><div class="footer-category-title"><div class="text-size-regular">Solution</div></div><div class="footer-links-container"><a href="/solutions/data-ingestion" class="footer-regular-link w-inline-block"><div class="text-size-regular">Data Ingestion</div></a><a href="/solutions/recon-automation" class="footer-regular-link w-inline-block"><div class="text-size-regular">Recon Automation</div></a><a href="/solutions/continuous-close" class="footer-regular-link w-inline-block"><div class="text-size-regular">Continuous Close</div></a><a href="/solutions/automated-workflows" class="footer-regular-link w-inline-block"><div class="text-size-regular">Automated Workflows</div></a><a href="/solutions/controls-and-audit-trails" class="footer-regular-link w-inline-block"><div class="text-size-regular">Controls and Audit Trails</div></a><a href="/solutions/accelerate-reporting-cycles" class="footer-regular-link w-inline-block"><div class="text-size-regular">Accelerate Reporting Cycles</div></a></div></div><div class="footer-col"><div class="footer-category-title"><div class="text-size-regular">Resources</div></div><div class="footer-links-container"><a href="/resources" class="footer-regular-link w-inline-block"><div class="text-size-regular">Resource Center</div></a><a href="/blog" class="footer-regular-link w-inline-block"><div class="text-size-regular">Blogs</div></a><a href="/resources/customers" class="footer-regular-link w-inline-block"><div class="text-size-regular">Case studies</div></a><a href="/resources/ebooks" class="footer-regular-link w-inline-block"><div class="text-size-regular">E-Books</div></a></div></div><div class="footer-col"><div class="footer-category-title"><div class="text-size-regular">Company</div></div><div class="footer-links-container"><a href="/about" class="footer-regular-link w-inline-block"><div class="text-size-regular">About us</div></a><a href="/press" class="footer-regular-link w-inline-block"><div class="text-size-regular">Press release</div></a></div></div><div id="w-node-ecf32241-edbd-bffc-5cc4-c35421af5226-21af51e5" class="footer-col email-col hide"><div class="footer-category-title"><div class="heading-h4 footer-email-heading">The future of finance starts with Bluecopa</div></div><div class="footer-email-subheading"><div class="text-size-medium">Get the latest in AI-powered finance operations, insights, and product updates — straight to your inbox.</div></div><div class="footer-form-wrapper w-form"><form id="wf-form-Footer-Form" name="wf-form-Footer-Form" data-name="Footer Form" method="get" class="footer-form" data-wf-page-id="69493df982efc5a4fa371976" data-wf-element-id="ecf32241-edbd-bffc-5cc4-c35421af522e"><div class="w-layout-vflex footer-text-input-wrapper"><input class="footer-text-input w-input" maxlength="256" name="Email" data-name="Email" placeholder="rajkumar123@gmail.com" type="email" id="Email" required=""/><Button class="footer-submit"><div class="footer-input-icon"><div class="w-embed"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_3074_12372)">
+<path d="M14.2327 8.45117H1.35938" stroke="#3548FF" stroke-width="1.33333" stroke-miterlimit="10"/>
+<path d="M9.15625 3.37891L14.2296 8.45224L9.15625 13.5189" stroke="#3548FF" stroke-width="1.33333" stroke-miterlimit="10"/>
+</g>
+<defs>
+<clipPath id="clip0_3074_12372">
+<rect width="16" height="16" fill="white"/>
+</clipPath>
+</defs>
+</svg></div></div></Button></div></form><div class="w-form-done"><div>Thank you! Your submission has been received!</div></div><div class="w-form-fail"><div>Oops! Something went wrong while submitting the form.</div></div></div></div></div><div class="footer-bottom-wrapper"><a href="/terms-of-service" class="footer-regular-link bottom-lnks w-inline-block"><div class="text-size-regular">Terms of Service</div></a><a href="/privacy" class="footer-regular-link bottom-lnks w-inline-block"><div class="text-size-regular">Privacy Policy</div></a><a href="#" class="footer-regular-link bottom-lnks hide w-inline-block"><div class="text-size-regular">Sitemap</div></a><div class="footer-category-title"><div class="text-size-regular">Copyright © <span id="copyright-year">2025</span> Bluecopa</div></div></div></div><div class="footer-stars-wrapper"><div class="footer-icon _1"><div class="icon testimonial-icon w-embed"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6 12C6 9.24419 9.1684 6 12 6C9.0593 6 6 2.78939 6 5.36442e-07C6 2.80758 2.74996 6 0 6C2.85906 6 6 9.24419 6 12Z" fill="currentcolor" stroke="currentcolor" stroke-linecap="round"/>
+</svg></div></div><div class="footer-icon _2"><div class="icon testimonial-icon w-embed"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6 12C6 9.24419 9.1684 6 12 6C9.0593 6 6 2.78939 6 5.36442e-07C6 2.80758 2.74996 6 0 6C2.85906 6 6 9.24419 6 12Z" fill="currentcolor" stroke="currentcolor" stroke-linecap="round"/>
+</svg></div></div><div class="footer-icon _3"><div class="icon testimonial-icon w-embed"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6 12C6 9.24419 9.1684 6 12 6C9.0593 6 6 2.78939 6 5.36442e-07C6 2.80758 2.74996 6 0 6C2.85906 6 6 9.24419 6 12Z" fill="currentcolor" stroke="currentcolor" stroke-linecap="round"/>
+</svg></div></div><div class="footer-icon _4"><div class="icon testimonial-icon w-embed"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6 12C6 9.24419 9.1684 6 12 6C9.0593 6 6 2.78939 6 5.36442e-07C6 2.80758 2.74996 6 0 6C2.85906 6 6 9.24419 6 12Z" fill="currentcolor" stroke="currentcolor" stroke-linecap="round"/>
+</svg></div></div></div><div class="footer-lines-v _1"></div><div class="footer-lines-v _2"></div></div></footer><div><div id="scroll-to-top" class="scroll-to-top"><div class="icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+  <path d="M6.6 2.2984L6.6 12L5.4 12L5.4 2.2984L0.843001 6.8554L2.6227e-07 6L6 2.62268e-07L12 6L11.157 6.8554L6.6 2.2984Z" fill="currentColor"/>
+</svg></div></div></div></div><script src="https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=6942ce8fafb579017202a0e0" type="text/javascript" integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script><script src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/js/webflow.schunk.e0c428ff9737f919.js" type="text/javascript" integrity="sha384-ar82P9eriV3WGOD8Lkag3kPxxkFE9GSaSPalaC0MRlR/5aACGoFQNfyqt0dNuYvt" crossorigin="anonymous"></script><script src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/js/webflow.schunk.fac6059a82708a0e.js" type="text/javascript" integrity="sha384-wERJASEDqWAwrnzO7UW6CNvrTn/HfTTKFG6kISTl2tu8rfGm3USg/qDR6BUiDXMH" crossorigin="anonymous"></script><script src="https://cdn.prod.website-files.com/6942ce8fafb579017202a0e0/js/webflow.a6717bec.73697a1b3da92fbf.js" type="text/javascript" integrity="sha384-diFkdYu/Wv48E9jJPxWxqhvUYbElqxdyPjXAdLUsRZd6Tj1KRe3nIH4+V61p1IO2" crossorigin="anonymous"></script><script src="https://cdn.prod.website-files.com/gsap/3.14.2/gsap.min.js" type="text/javascript"></script><script src="https://cdn.prod.website-files.com/gsap/3.14.2/SplitText.min.js" type="text/javascript"></script><script src="https://cdn.prod.website-files.com/gsap/3.14.2/ScrollTrigger.min.js" type="text/javascript"></script><script type="text/javascript">gsap.registerPlugin(SplitText,ScrollTrigger);</script><!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5QYLHR7RFJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-5QYLHR7RFJ');
+</script>
+
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "m85iigvzkj");
+</script>
+
+
+
+<!-- [ShaikSaif PowerUps] Webflow Marquee -->
+<script defer src="https://cdn.jsdelivr.net/npm/@imshaiksaif/webflow-marquee@latest/dist/marqueeHandler.js"></script>
+
+
+
+<script>
+$(document).ready(function() {
+$('#toggle-open').addClass('w-open');
+
+}
+
+</script>
+
+<script>
+// Get the current year
+const currentYear = new Date().getFullYear();
+
+// Select the element where the copyright year is displayed
+const copyrightElement = document.querySelector('#copyright-year');
+
+// Set the text content of the element to the current year
+if (copyrightElement) {
+  copyrightElement.textContent = currentYear;
+}
+</script>
+
+
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const dropdownToggles = document.querySelectorAll('.navbar_dropdwn-toggle');
+  const dropdownLists = document.querySelectorAll('.navbar_dropdown-list');
+
+  const closeAllDropdowns = () => {
+    dropdownLists.forEach(list => (list.style.display = 'none'));
+    dropdownToggles.forEach(toggle => toggle.classList.remove('open'));
+  };
+
+  dropdownToggles.forEach(toggle => {
+    toggle.addEventListener('click', function (e) {
+      e.stopPropagation();
+
+      const parentDropdown = this.closest('.navbar_menu-dropdown');
+      const dropdownList = parentDropdown.querySelector('.navbar_dropdown-list');
+
+      const isOpen =
+        dropdownList.style.display !== 'none' && dropdownList.style.display !== '';
+
+      closeAllDropdowns();
+
+      if (!isOpen) {
+        dropdownList.style.display = 'block';
+        this.classList.add('open');
+      }
+    });
+  });
+
+  // Close only when clicking the wrapper BACKGROUND (not inside .container.nav)
+  document.addEventListener('click', function (e) {
+    const wrapper = e.target.closest('.nav-dd-wrapper');
+    if (!wrapper) {
+      // click fully outside dropdown area
+      if (!e.target.closest('.navbar_menu-dropdown')) closeAllDropdowns();
+      return;
+    }
+
+    // If click happened inside the nav content, don't close
+    if (e.target.closest('.container.nav')) return;
+
+    // Click on wrapper (or decoration area) -> close
+    closeAllDropdowns();
+  });
+});
+</script>
+
+
+<script>
+// Needs GSAP + ScrollTrigger
+document.addEventListener("DOMContentLoaded", () => {
+  const btn = document.getElementById("scroll-to-top");
+  const footer = document.querySelector("footer");
+  if (!btn || !footer || !window.gsap) return;
+
+  gsap.registerPlugin(ScrollTrigger);
+
+  const px = (rem) =>
+    rem * parseFloat(getComputedStyle(document.documentElement).fontSize || 16);
+
+  const tween = (show) =>
+    gsap.to(btn, {
+      autoAlpha: show ? 1 : 0,
+      pointerEvents: show ? "auto" : "none",
+      duration: 0.03,
+      ease: "power2.inOut",
+      overwrite: "auto",
+    });
+
+  const update = () => {
+    const showAfter = window.scrollY >= px(20); // 20rem scrolled
+    const footerNear =
+      footer.getBoundingClientRect().top <= window.innerHeight - px(2.5); // footer top within 2.5rem of view
+    tween(showAfter && !footerNear);
+  };
+
+  btn.addEventListener("click", (e) => {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  gsap.ticker.add(update);
+  window.addEventListener("resize", update);
+  update();
+});
+</script><!--script>
+document.addEventListener("click", function (event) {
+  let dropdownElement = event.target.closest("[data-dropdown]");
+  
+  if (dropdownElement) {
+    const dropdownValue = dropdownElement.getAttribute("data-dropdown");
+    const tabElement = document.querySelector(`[data-w-tab="${dropdownValue}"]`);
+    
+    if (tabElement) tabElement.click();
+    
+    const replaceTextElement = document.querySelector("#replace-text");
+    if (replaceTextElement) {
+      replaceTextElement.textContent = dropdownElement.textContent.trim();
+    }
+    
+    document.querySelectorAll(".integration-category-links").forEach(link => {
+      link.classList.remove('is-active');
+    });
+    dropdownElement.classList.add('is-active');
+    
+    const dropdownToggle = dropdownElement.closest(".w-dropdown");
+    if (dropdownToggle) {
+      const dropdownList = dropdownToggle.querySelector(".w-dropdown-list");
+      dropdownList.style.display = "none";
+      dropdownToggle.classList.remove("w--open");
+    }
+  }
+});
+
+document.querySelectorAll('.w-dropdown-toggle').forEach(toggle => {
+  toggle.addEventListener('click', function (e) {
+    e.stopPropagation();
+    const dropdown = toggle.closest(".w-dropdown");
+    const dropdownList = dropdown.querySelector(".w-dropdown-list");
+    
+    const isOpen = dropdownList.style.display === "block";
+    dropdownList.style.display = isOpen ? "none" : "block";
+    dropdown.classList.toggle("w--open", !isOpen);
+  });
+});
+
+</script-->
+
+<!--script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const tabs = document.querySelectorAll('.integrations-tabs-toggle');
+    const targetSection = document.getElementById('integration-tab-container');
+
+    // Function to smoothly scroll to the target section with a top padding offset
+    const scrollToSectionWithPadding = () => {
+      if (targetSection) {
+        // Get the offset position of the section
+        const sectionTop = targetSection.offsetTop;
+        
+        // Scroll to the section with an offset of 80px
+        window.scrollTo({
+          top: sectionTop,  // Adjust the scroll position by 80px
+          behavior: 'smooth'     // Smooth scroll
+        });
+      }
+    };
+
+    // Add event listener to each tab
+    tabs.forEach(tab => {
+      tab.addEventListener('click', function(event) {
+        // Let Webflow handle the tab switch
+        // Add a slight delay to ensure the tab has time to switch
+        setTimeout(() => {
+          // Scroll to the section after the tab switch
+          scrollToSectionWithPadding();
+        }, 0.1); // Adjust the timeout duration if necessary
+      });
+    });
+  });
+</script-->
+
+
+
+<script>
+  // Toggle dropdown open/close when the main button is clicked
+  document.getElementById("integration-category-toggle").addEventListener("click", function() {
+    // Toggle the class 'w--open' to open/close the dropdown
+    this.classList.toggle("w--open");
+
+    // Toggle the 'aria-expanded' attribute to reflect the current state
+    const expanded = this.getAttribute("aria-expanded") === "true";
+    this.setAttribute("aria-expanded", !expanded);
+
+    // Optionally, close the dropdown list when the main button is clicked
+    document.getElementById("w-dropdown-list-8").classList.toggle("w--open");
+  });
+
+  // Change the text of #replace-text when a link is clicked
+  document.querySelectorAll(".integration-category-links").forEach(function(link) {
+    link.addEventListener("click", function(event) {
+      // Prevent default link behavior (optional)
+      event.preventDefault();
+
+      // Get the text from the clicked link
+      const newText = this.innerText;
+
+      // Set the new text inside the #replace-text div
+      document.getElementById("replace-text").innerText = newText;
+
+      // Close the dropdown by removing the 'w--open' class
+      document.getElementById("integration-category-toggle").classList.remove("w--open");
+      document.getElementById("integration-category-toggle").setAttribute("aria-expanded", "false");
+
+      // Close the dropdown list by removing the 'w--open' class
+      document.getElementById("w-dropdown-list-8").classList.remove("w--open");
+    });
+  });
+</script></body></html>
